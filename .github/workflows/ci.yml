@@ -1,0 +1,18 @@
+name: offline
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked --python 3.12
+      - run: |
+          source .venv/bin/activate
+          ruff format --check .
+          ruff check .
+          mypy src tests
+          pytest
+          PYTHONPATH=src python -m recall.scenarios
+          PYTHONPATH=src python -m recall.evaluate_memory dev
+          PYTHONPATH=src python -m recall.evaluate_memory heldout

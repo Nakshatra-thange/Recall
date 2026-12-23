@@ -1,0 +1,55 @@
+# Project progress
+
+Phase 1 approved. Phase 2 locally verified. Stop before Phase 3 pending explicit approval.
+
+| Phase | Status | Evidence required to exit |
+| --- | --- | --- |
+| 1 — Stateful LangGraph foundations | Complete | Six text scripts, isolation and bounded traces |
+| 2 — Persistent memory architecture | Complete | Scoped memory fixtures and retrieval measurements |
+| 3 — Durable execution and recovery | Planned | Crash, authorization and concurrency traces |
+| 4 — Real-time voice integration | Planned | Audio replay and cancellation timing |
+| 5 — Evaluation and research | Planned | Paired A–D report and reproducible runs |
+
+Use the [phase gates](BUILD_PHASES.md). For every update record scope, revision, commands, pass and failure counts, measured metrics, limitations, outstanding decisions and approval status.
+
+## Phase 0 evidence
+
+Initial inspection with pwd, ls -la and git status --short found an empty directory without Git metadata or existing instructions. Reviewed nine arXiv records and official Python framework guides linked in [research](RESEARCH.md) and [architecture](ARCHITECTURE.md).
+
+Documentation validation uses a Python pathlib scan for file inventory, local links, balanced fences, diagram count and phase coverage, plus manual review of terminology and gates. Mermaid CLI and Markdown lint were unavailable. Diagram rendering remains unverified. Application tests, formatting and type checks do not apply to this documentation-only workspace.
+
+Open decisions include caller authentication and account linking, retention periods, provider reconciliation guarantees, and latency and token budgets. Synthetic identities and read-only tools allow Phase 1 to proceed once approved.
+
+Python 3 validation passed for seven files, 16 local links, balanced fences, five Mermaid blocks and all five phases in both plan and tracker.
+
+## Phase 1 evidence
+
+Local working tree on the initial Git branch, no commit. uv 0.9.28 selected Python 3.12.11. Locked LangGraph 1.3.6. See [implementation](PHASE1_IMPLEMENTATION.md), [results](phase1-results.jsonl) and [correction trace](phase1-correction.jsonl).
+
+- uv sync --locked --python 3.12 installed the environment. Initial sandbox restrictions on Git initialization and dependency access were resolved with approved commands.
+- Initial mypy errors around Pydantic and async registration and Ruff findings were fixed. Ruff format and lint, strict mypy and pytest -q passed locally with 34 tests, zero failures. GitHub Actions configured but not run remotely.
+- With PYTHONPATH=src, python -m recall.cli --demo conversation --debug and interactive thread switching, inspection and reset were exercised. python -m recall.scenarios matched expected outcomes for 11/11 turns, including intentional failures. 70/70 labeled slot values including nulls, 2/2 corrections, 11/11 tool selections, argument checks, retry checks and empty alternate-thread probes. Five successful searches, three clarifications and three expected failures. Total measured turn time 166.14 ms including 111.04 ms for injected timeouts. Setup excluded. Single offline run only.
+
+| Script | Steps by turn | Calls by turn | Total retries |
+| --- | --- | --- | --- |
+| Complete | 6 | 1 | 0 |
+| Missing date | 3 | 0 | 0 |
+| Corrected date | 6, 6 | 1, 1 | 0 |
+| Invalid date | 1 | 0 | 0 |
+| Timeout | 7 | 2 | 1 |
+| Looping model | 3 | 0 | 0 |
+| Conversation | 3, 3, 6, 6 | 0, 0, 1, 1 | 0 |
+
+The baseline measures deterministic contracts only. No inference about live model quality or voice latency is warranted. Real identity, retention, durable recovery and provider integration remain open. Stop before Phase 2.
+
+## Phase 2 evidence
+
+Pre-change pytest passed 34 tests. The original scenario runner reproduced 11 turns, 50 steps, 7 attempts, 70 correct slot values and 168.29 ms in this run. Existing seven-node graph retained. Repository remains an uncommitted working tree. The supplied request ended mid-criterion after mentioning both retrieval paths. Both were exercised.
+
+Docker Desktop was started. The initial image download stalled, so the services use the cached pgvector image pinned by digest. The stale download client was stopped. Development and isolated test services passed health checks. Local .env is ignored. The migration ran against both databases. The development CLI smoke test created synthetic history under verify_phase2 and removed its departure preference.
+
+Verification commands are in the [README](../README.md). RECALL_DB_TEST=1 pytest -q passed 51 tests including PostgreSQL, with no skips. Ruff formatting, lint, strict mypy and Phase 1 replay were checked locally. The ordinary CI path excludes the opt-in database test. See [memory results](MEMORY_EVALUATION.md) for both 11-case splits and the consolidation probe. Synthetic embeddings only. No production authentication, retention policy, durable graph recovery or voice. Phase 3 requires approval.
+
+## Phase 3 preflight
+
+The original 51 tests passed with RECALL_DB_TEST=1 including PostgreSQL rollback, concurrency and process restart. Phase 1 matched the stored 11 turns and both Phase 2 splits matched their metric counts (timings excluded). Added a passing direct procedure-store and bounded evidence regression covering supersession, deletion and foreign users. Reviewed all visible Phase 2 requirements against BUILD_PHASES.md. Both retrieval paths have coverage. The truncated ending cannot be reconstructed. Hash embeddings, narrow English patterns, application-level isolation and retained tombstones remain limitations. Reviewed the untracked inventory and ignored local environment and caches. Compose uses a named volume outside Git.
