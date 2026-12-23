@@ -193,3 +193,63 @@ p[role="alert"] {
     flex-wrap: wrap;
   }
 }
+.research {
+  margin: 18px 0;
+  border-left: 4px solid #007662;
+}
+.research > summary {
+  color: #075c50;
+  font-weight: 650;
+}
+.study .line {
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+.study .panels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+  gap: 26px;
+}
+.study .scroll {
+  overflow: auto;
+}
+.study table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+  font-size: 14px;
+}
+.study th,
+.study td {
+  white-space: nowrap;
+  text-align: right;
+  padding: 9px;
+  border-bottom: 1px solid #d8e1dd;
+}
+.study th:first-child {
+  text-align: left;
+}
+.study thead {
+  background: #eef5f2;
+}
+.study meter {
+  accent-color: #007662;
+}
+.study select {
+  max-width: 100%;
+  font: inherit;
+  background: white;
+  border: 1px solid #789c95;
+  color: inherit;
+  padding: 8px;
+  border-radius: 6px;
+}
+.study pre {
+  overflow: auto;
+  max-height: 420px;
+  font-size: 13px;
+}
+.study details {
+  margin: 8px 0;
+  padding: 12px;
+}

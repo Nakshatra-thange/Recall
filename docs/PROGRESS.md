@@ -1,6 +1,6 @@
 # Project progress
 
-Phase 3 approved. Phase 4 locally verified with cloud testing blocked. Phase 5 requires explicit approval.
+Phase 4 approved for progression. Phase 5 evaluated locally and ready for review. Live cloud verification remains blocked.
 
 | Phase | Status | Evidence required to exit |
 | --- | --- | --- |
@@ -8,7 +8,7 @@ Phase 3 approved. Phase 4 locally verified with cloud testing blocked. Phase 5 r
 | 2 — Persistent memory architecture | Complete | Scoped memory fixtures and retrieval measurements |
 | 3 — Durable execution and recovery | Complete | Crash, authorization and concurrency traces |
 | 4 — Real-time voice integration | Local checks passed, cloud blocked | Audio replay and cancellation timing |
-| 5 — Evaluation and research | Planned | Paired A–D report and reproducible runs |
+| 5 — Evaluation and research | Local report complete, cloud blocked | Paired A–D report and reproducible runs |
 
 Use the [phase gates](BUILD_PHASES.md). For every update record scope, revision, commands, pass and failure counts, measured metrics, limitations, outstanding decisions and approval status.
 
@@ -67,3 +67,11 @@ Preflight 59da09c was clean. All 80 PostgreSQL tests passed. No LiveKit, Sarvam 
 RECALL_DB_TEST=1 pytest -q passed 99 tests in 15.45 s with zero skips. Phase 1, memory, durability and voice runners reproduced deterministic scores. Ruff format, lint, strict mypy, TypeScript, Vite build, Chromium text smoke and local token checks passed. No remote CI claim. See [README](../README.md) for commands. The [latency study](VOICE_LATENCY.md) does not establish a live latency target.
 
 During the documentation pass the working tree moved to 0463e44, which already included the voice implementation and tracked origin/main. That commit and remote were preserved. No push was performed by the agent. Real-room testing, consented acoustic data, provider failures in live calls and authentication remain open. Stop before Phase 5.
+
+## Phase 5 · comparative evaluation
+
+Started clean at cc1efae on main with origin preserved. The [preflight](PHASE5_PREFLIGHT.md) records the stopped Docker daemon, connection failures, successful 99-test rerun and agreement with Phase 1–4 results. Inspected the installed LangGraph 1.3.6 persistence behavior and prior artifacts. LiveKit, Sarvam and hosted LLM settings absent. [Protocol](EXPERIMENT_PROTOCOL.md) and v1 digest recorded before held-out evaluation.
+
+Ran the [replication commands](PHASE5_IMPLEMENTATION.md) with outputs under eval/runs. Development initially dropped call IDs and raised KeyError. Fixed before held-out use and reran 32 development trials. E6 first attempted recover without an explicit workflow ID and failed closed. Changed to the owner-scoped single-workflow resume path before collecting the 21 rows. E1 deterministic rerun matched all 144 case-arm outcomes, IDs, slots, selection, argument checks and failures. A completed --resume left 144 rows. E3, E4 and E5 plus E1 rules and Apple gave 1088 rows. E2 and E8 are overlapping slices. python -m eval.report regenerated the [summary](../eval/runs/summary.json). E4 expanded wrong-ID diagnostic corrected in aggregation while preserving raw flags. See [report](RESEARCH_REPORT.md) for negative results and [failure analysis](FAILURE_ANALYSIS.md).
+
+RECALL_DB_TEST=1 pytest -q passed 109 tests in 17.14 s without skips. Earlier development Ruff findings and mypy narrowing errors were fixed. ruff format --check . passed 70 files, ruff check . passed, mypy src tests eval passed 40 files. npm run build --prefix web passed TypeScript and Vite, with warnings for the LiveKit and lazy research chunks. CHROMIUM set to local headless Chromium, npm test --prefix web passed recorded study navigation, trace inspection, text correction and disconnect against a temporary loopback server. No remote CI run. Local relative links and whitespace checked. No new diagrams. Cloud microphone, ASR, TTS, client timing and cross-call verification remain open. No push.

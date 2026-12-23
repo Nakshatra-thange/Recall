@@ -1,6 +1,12 @@
 # RECALL
 
-Phase 4 adds a LiveKit worker and React console to a travel agent with persistent memory and approval-gated simulated reservations. It explores how to keep a conversation consistent when a caller gives partial instructions or changes a request. All prices and availability are simulated. No real booking or payment is supported. LiveKit Cloud and Sarvam remain unverified.
+RECALL measures what cross-call memory costs in latency, context and wrong personalization. A React console and LiveKit worker connect to a LangGraph travel agent with persistent memory and approval-gated simulated reservations. It explores how to keep a conversation consistent when a caller gives partial instructions or changes a request. All prices and availability are simulated. No real booking or payment is supported. LiveKit Cloud and Sarvam remain unverified.
+
+## What the evaluation found
+
+Across 36 held-out synthetic stories, hybrid and chronological history each passed 32 deterministic tasks. Hybrid averaged 38.33 versus 144.39 MiniLM evidence tokens. With an Apple guided citation reader the scores were 66/108 and 36/108, including three greedy repetitions. That reader never chose abstention. The ledger avoided two repeat dispatches on simulated restart. No cloud voice latency was measured.
+
+The implementation demonstrates StateGraph routing, parallel supersteps and reducers, bounded ToolNode calls, Runtime context, stores, thread checkpoints, interrupt and Command resume, state history, retries and reconciliation. See the [research report](docs/RESEARCH_REPORT.md), [interview guide](docs/INTERVIEW_GUIDE.md) and [frozen dataset](docs/DATASET_CARD.md).
 
 ## Run from the repository root
 
@@ -192,4 +198,16 @@ Try “budget 3150”, “clear budget”, “evening”, “2 passengers”, �
 
 A compiled LangGraph workflow merges validated slot changes, asks for missing information and dispatches read-only ToolNode calls. Process-local checkpoints distinguish users and threads. Restarting clears ordinary chat state. Explicit reservation workflows use PostgreSQL. PostgreSQL memories survive independently. See the [implementation](docs/PHASE1_IMPLEMENTATION.md), [execution guide](docs/LANGGRAPH_UNDER_THE_HOOD.md) and [progress](docs/PROGRESS.md).
 
-Phase 5 controlled experiments remain planned. Read the [architecture](docs/ARCHITECTURE.md), [research](docs/RESEARCH.md), [evaluation plan](docs/EVALUATION.md), [gates](docs/BUILD_PHASES.md) and [engineering rules](AGENTS.md).
+Phase 5 local results are available in the [research report](docs/RESEARCH_REPORT.md). Read the [architecture](docs/ARCHITECTURE.md), [research](docs/RESEARCH.md), [evaluation plan](docs/EVALUATION.md), [gates](docs/BUILD_PHASES.md) and [engineering rules](AGENTS.md).
+
+## Reproduce Phase 5
+
+Run python -m eval.report to regenerate aggregates from the checked-in trials. Build and start the web console as above, expand **Research evaluation**, select a study and inspect a trial. This recorded view needs no cloud credentials. To rerun a paired comparison after preparing the cached MiniLM snapshot and local-embeddings environment, use the following commands.
+
+```sh
+export PYTHONPATH="$PWD/src:$PWD" HF_HUB_OFFLINE=1
+python -m eval.study /tmp/recall-repeat/E1 --experiment E1
+python -m eval.report /tmp/recall-repeat
+```
+
+See [all reproduction commands](docs/PHASE5_IMPLEMENTATION.md), [protocol](docs/EXPERIMENT_PROTOCOL.md), [baselines](docs/BASELINES.md), [ablations](docs/ABLATION_STUDY.md), [failures](docs/FAILURE_ANALYSIS.md) and [verification](docs/PROGRESS.md). The environment, procedures and simulated provider assumptions constrain the results. No production reliability claim.

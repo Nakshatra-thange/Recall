@@ -16,6 +16,15 @@ struct RecallModel {
         guard SystemLanguageModel.default.availability == .available else { exit(2) }
         let session = LanguageModelSession(instructions: request.instruction)
         typealias Schema = DynamicGenerationSchema
+        if request.instruction.hasPrefix("Resolve") {
+            let root = Schema(name: "Citation", properties: [
+                .init(name: "source", description: "Evidence number, zero for none", schema: Schema(type: Int.self))
+            ])
+            let schema = try GenerationSchema(root: root, dependencies: [])
+            let result = try await session.respond(to: request.input, schema: schema, options: GenerationOptions(sampling: .greedy))
+            FileHandle.standardOutput.write(Data(result.content.jsonString.utf8))
+            return
+        }
         if request.instruction.hasPrefix("Classify") || request.instruction.hasPrefix("Extract") {
             let payload = try JSONSerialization.jsonObject(with: Data(request.input.utf8),options:.fragmentsAllowed) as? [String:Any]
             let allowed = payload?["allowed fields"] as? [String] ?? []

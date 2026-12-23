@@ -1,3 +1,5 @@
+import { lazy, Suspense } from "react";
+const Research = lazy(() => import("./Research"));
 import { useEffect, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import {
@@ -69,6 +71,7 @@ function Channel({
   );
 }
 function App() {
+  const [research, setResearch] = useState(false);
   const [session, setSession] = useState(""),
     [voice, setVoice] = useState<Join>(),
     [status, state] = useState("offline"),
@@ -171,6 +174,17 @@ function App() {
         {status}
         <button onClick={connect}>{session ? "Disconnect" : "Connect"}</button>
       </header>
+      <details
+        className="research"
+        onToggle={(e) => setResearch(e.currentTarget.open)}
+      >
+        <summary>Research evaluation</summary>
+        {research && (
+          <Suspense fallback="Loading recorded runs…">
+            <Research />
+          </Suspense>
+        )}
+      </details>
       <section className="lead">
         <div>
           <h1>Travel session</h1>

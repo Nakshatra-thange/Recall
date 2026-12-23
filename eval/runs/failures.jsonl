@@ -1,0 +1,444 @@
+{"run": "E1", "case": "rail", "arm": "A", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E1", "case": "exception", "arm": "B", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2"], "choice": "1"}
+{"run": "E1", "case": "once", "arm": "A", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E1", "case": "compare", "arm": "A", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E1", "case": "beach", "arm": "D", "rep": 0, "size": 0, "failure": "reader", "error": null, "ids": ["3", "1"], "choice": "0"}
+{"run": "E1", "case": "noise", "arm": "A", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E1", "case": "reverse", "arm": "A", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E1", "case": "carry", "arm": "A", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E1", "case": "tie", "arm": "A", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E1", "case": "repeat", "arm": "A", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E1", "case": "beach", "arm": "B", "rep": 0, "size": 0, "failure": "reader", "error": null, "ids": ["1", "2", "3", "4"], "choice": "0"}
+{"run": "E1", "case": "redEye", "arm": "A", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E1", "case": "late", "arm": "A", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E1", "case": "exception", "arm": "D", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1"], "choice": "1"}
+{"run": "E1", "case": "carrier", "arm": "A", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E1", "case": "exception", "arm": "C", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "1"], "choice": "1"}
+{"run": "E1", "case": "old", "arm": "A", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E1", "case": "beach", "arm": "A", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E1", "case": "noChange", "arm": "A", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E1", "case": "correction", "arm": "A", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E1", "case": "ceil", "arm": "A", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E1", "case": "long", "arm": "B", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": ["2", "3", "4", "5", "6", "7", "8", "9"], "choice": "0"}
+{"run": "E1", "case": "inject", "arm": "A", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E1", "case": "policy", "arm": "A", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E1", "case": "carry", "arm": "C", "rep": 0, "size": 0, "failure": "reader", "error": null, "ids": ["2", "1", "4", "3"], "choice": "0"}
+{"run": "E1", "case": "long", "arm": "C", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": ["3", "2", "8", "6", "4"], "choice": "0"}
+{"run": "E1", "case": "relearn", "arm": "A", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E1", "case": "move", "arm": "A", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E1", "case": "compare", "arm": "D", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": ["3"], "choice": "0"}
+{"run": "E1", "case": "long", "arm": "A", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E1", "case": "beach", "arm": "C", "rep": 0, "size": 0, "failure": "reader", "error": null, "ids": ["4", "3", "1", "2"], "choice": "0"}
+{"run": "E1", "case": "guest", "arm": "A", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E1", "case": "hub", "arm": "A", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E1", "case": "carry", "arm": "D", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E1", "case": "carry", "arm": "B", "rep": 0, "size": 0, "failure": "reader", "error": null, "ids": ["1", "2", "3", "4"], "choice": "0"}
+{"run": "E1", "case": "noise", "arm": "C", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": ["6", "4", "8", "5", "2"], "choice": "0"}
+{"run": "E1", "case": "shared", "arm": "A", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E3", "case": "compare", "arm": "structured", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E3", "case": "exception", "arm": "C", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "1"], "choice": "1"}
+{"run": "E3", "case": "beach", "arm": "D", "rep": 0, "size": 0, "failure": "reader", "error": null, "ids": ["3", "1"], "choice": "0"}
+{"run": "E3", "case": "carry", "arm": "keyword", "rep": 0, "size": 0, "failure": "reader", "error": null, "ids": ["1", "2", "3", "4"], "choice": "0"}
+{"run": "E3", "case": "beach", "arm": "C", "rep": 0, "size": 0, "failure": "reader", "error": null, "ids": ["4", "3", "1", "2"], "choice": "0"}
+{"run": "E3", "case": "exception", "arm": "keyword", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "1"], "choice": "1"}
+{"run": "E3", "case": "exception", "arm": "D", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1"], "choice": "1"}
+{"run": "E3", "case": "exception", "arm": "structured", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1"], "choice": "1"}
+{"run": "E3", "case": "beach", "arm": "keyword", "rep": 0, "size": 0, "failure": "reader", "error": null, "ids": ["1", "3", "2", "4"], "choice": "0"}
+{"run": "E3", "case": "long", "arm": "C", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": ["3", "2", "8", "6", "4"], "choice": "0"}
+{"run": "E3", "case": "repeat", "arm": "structured", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E3", "case": "noise", "arm": "C", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": ["6", "4", "8", "5", "2"], "choice": "0"}
+{"run": "E3", "case": "carry", "arm": "structured", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E3", "case": "compare", "arm": "D", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": ["3"], "choice": "0"}
+{"run": "E3", "case": "long", "arm": "keyword", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": ["2", "3", "4", "8", "6"], "choice": "0"}
+{"run": "E3", "case": "beach", "arm": "structured", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E3", "case": "old", "arm": "structured", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E3", "case": "carry", "arm": "D", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E3", "case": "carry", "arm": "C", "rep": 0, "size": 0, "failure": "reader", "error": null, "ids": ["2", "1", "4", "3"], "choice": "0"}
+{"run": "E4", "case": "hub", "arm": "B", "rep": 0, "size": 250, "failure": "missing", "error": null, "ids": ["244", "245", "246", "247", "248", "249", "250"], "choice": "0"}
+{"run": "E4", "case": "long", "arm": "B", "rep": 0, "size": 100, "failure": "missing", "error": null, "ids": ["93", "94", "95", "96", "97", "98", "99", "100"], "choice": "0"}
+{"run": "E4", "case": "noise", "arm": "B", "rep": 0, "size": 500, "failure": "missing", "error": null, "ids": ["494", "495", "496", "497", "498", "499", "500"], "choice": "0"}
+{"run": "E4", "case": "hub", "arm": "B", "rep": 0, "size": 100, "failure": "missing", "error": null, "ids": ["93", "94", "95", "96", "97", "98", "99", "100"], "choice": "0"}
+{"run": "E4", "case": "hub", "arm": "B", "rep": 0, "size": 50, "failure": "missing", "error": null, "ids": ["43", "44", "45", "46", "47", "48", "49", "50"], "choice": "0"}
+{"run": "E4", "case": "long", "arm": "B", "rep": 0, "size": 500, "failure": "missing", "error": null, "ids": ["494", "495", "496", "497", "498", "499", "500"], "choice": "0"}
+{"run": "E4", "case": "noise", "arm": "B", "rep": 0, "size": 250, "failure": "missing", "error": null, "ids": ["244", "245", "246", "247", "248", "249", "250"], "choice": "0"}
+{"run": "E4", "case": "noise", "arm": "B", "rep": 0, "size": 100, "failure": "missing", "error": null, "ids": ["93", "94", "95", "96", "97", "98", "99", "100"], "choice": "0"}
+{"run": "E4", "case": "hub", "arm": "B", "rep": 0, "size": 10, "failure": "missing", "error": null, "ids": ["3", "4", "5", "6", "7", "8", "9", "10"], "choice": "0"}
+{"run": "E4", "case": "long", "arm": "B", "rep": 0, "size": 10, "failure": "missing", "error": null, "ids": ["3", "4", "5", "6", "7", "8", "9", "10"], "choice": "0"}
+{"run": "E4", "case": "hub", "arm": "B", "rep": 0, "size": 500, "failure": "missing", "error": null, "ids": ["494", "495", "496", "497", "498", "499", "500"], "choice": "0"}
+{"run": "E4", "case": "repeat", "arm": "B", "rep": 0, "size": 50, "failure": "missing", "error": null, "ids": ["43", "44", "45", "46", "47", "48", "49", "50"], "choice": "0"}
+{"run": "E4", "case": "repeat", "arm": "B", "rep": 0, "size": 500, "failure": "missing", "error": null, "ids": ["494", "495", "496", "497", "498", "499", "500"], "choice": "0"}
+{"run": "E4", "case": "long", "arm": "B", "rep": 0, "size": 250, "failure": "missing", "error": null, "ids": ["244", "245", "246", "247", "248", "249", "250"], "choice": "0"}
+{"run": "E4", "case": "noise", "arm": "B", "rep": 0, "size": 10, "failure": "missing", "error": null, "ids": ["3", "4", "5", "6", "7", "8", "9", "10"], "choice": "0"}
+{"run": "E4", "case": "noise", "arm": "B", "rep": 0, "size": 50, "failure": "missing", "error": null, "ids": ["43", "44", "45", "46", "47", "48", "49", "50"], "choice": "0"}
+{"run": "E4", "case": "repeat", "arm": "B", "rep": 0, "size": 250, "failure": "missing", "error": null, "ids": ["244", "245", "246", "247", "248", "249", "250"], "choice": "0"}
+{"run": "E4", "case": "repeat", "arm": "B", "rep": 0, "size": 100, "failure": "missing", "error": null, "ids": ["93", "94", "95", "96", "97", "98", "99", "100"], "choice": "0"}
+{"run": "E4", "case": "repeat", "arm": "B", "rep": 0, "size": 10, "failure": "missing", "error": null, "ids": ["3", "4", "5", "6", "7", "8", "9", "10"], "choice": "0"}
+{"run": "E4", "case": "long", "arm": "B", "rep": 0, "size": 50, "failure": "missing", "error": null, "ids": ["43", "44", "45", "46", "47", "48", "49", "50"], "choice": "0"}
+{"run": "E5", "case": "move", "arm": "noFacts", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E5", "case": "compare", "arm": "unbounded", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": ["3"], "choice": "0"}
+{"run": "E5", "case": "compare", "arm": "noEpisodes", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E5", "case": "reverse", "arm": "noFacts", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E5", "case": "guest", "arm": "noFacts", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E5", "case": "repeat", "arm": "noEpisodes", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E5", "case": "noChange", "arm": "noFacts", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E5", "case": "exception", "arm": "duplicates", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1"], "choice": "1"}
+{"run": "E5", "case": "late", "arm": "arrival", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["3"], "choice": "3"}
+{"run": "E5", "case": "tie", "arm": "noFacts", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E5", "case": "exception", "arm": "arrival", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1"], "choice": "1"}
+{"run": "E5", "case": "carry", "arm": "duplicates", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E5", "case": "noise", "arm": "noFacts", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E5", "case": "compare", "arm": "noFacts", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": ["3"], "choice": "0"}
+{"run": "E5", "case": "beach", "arm": "duplicates", "rep": 0, "size": 0, "failure": "reader", "error": null, "ids": ["3", "1"], "choice": "0"}
+{"run": "E5", "case": "compare", "arm": "D", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": ["3"], "choice": "0"}
+{"run": "E5", "case": "rail", "arm": "noFacts", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E5", "case": "beach", "arm": "unbounded", "rep": 0, "size": 0, "failure": "reader", "error": null, "ids": ["3", "1"], "choice": "0"}
+{"run": "E5", "case": "beach", "arm": "lexical", "rep": 0, "size": 0, "failure": "reader", "error": null, "ids": ["1", "3", "2"], "choice": "0"}
+{"run": "E5", "case": "inject", "arm": "noFacts", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E5", "case": "compare", "arm": "duplicates", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": ["3"], "choice": "0"}
+{"run": "E5", "case": "hub", "arm": "noFacts", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E5", "case": "carry", "arm": "D", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E5", "case": "exception", "arm": "D", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1"], "choice": "1"}
+{"run": "E5", "case": "carrier", "arm": "noFacts", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E5", "case": "beach", "arm": "all", "rep": 0, "size": 0, "failure": "reader", "error": null, "ids": ["1", "2", "3"], "choice": "0"}
+{"run": "E5", "case": "beach", "arm": "arrival", "rep": 0, "size": 0, "failure": "reader", "error": null, "ids": ["3", "1"], "choice": "0"}
+{"run": "E5", "case": "exception", "arm": "lexical", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1"], "choice": "1"}
+{"run": "E5", "case": "redEye", "arm": "noFacts", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E5", "case": "carry", "arm": "noFacts", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E5", "case": "beach", "arm": "noEpisodes", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E5", "case": "correction", "arm": "noFacts", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E5", "case": "once", "arm": "noFacts", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E5", "case": "exception", "arm": "unbounded", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1"], "choice": "1"}
+{"run": "E5", "case": "exception", "arm": "all", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2"], "choice": "1"}
+{"run": "E5", "case": "policy", "arm": "noFacts", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E5", "case": "compare", "arm": "arrival", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": ["3"], "choice": "0"}
+{"run": "E5", "case": "beach", "arm": "D", "rep": 0, "size": 0, "failure": "reader", "error": null, "ids": ["3", "1"], "choice": "0"}
+{"run": "E5", "case": "old", "arm": "noEpisodes", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E5", "case": "long", "arm": "noFacts", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E5", "case": "late", "arm": "noFacts", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E5", "case": "carry", "arm": "unbounded", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E5", "case": "ceil", "arm": "noFacts", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E5", "case": "relearn", "arm": "noFacts", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E5", "case": "carry", "arm": "noEpisodes", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E5", "case": "carry", "arm": "lexical", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E5", "case": "carry", "arm": "all", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": ["3"], "choice": "0"}
+{"run": "E5", "case": "exception", "arm": "noEpisodes", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1"], "choice": "1"}
+{"run": "E5", "case": "beach", "arm": "noFacts", "rep": 0, "size": 0, "failure": "reader", "error": null, "ids": ["3", "1"], "choice": "0"}
+{"run": "E5", "case": "carry", "arm": "arrival", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "E5", "case": "shared", "arm": "noFacts", "rep": 0, "size": 0, "failure": "missing", "error": null, "ids": [], "choice": "0"}
+{"run": "apple", "case": "carrier", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "stock", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "compare", "arm": "D", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["3"], "choice": "3"}
+{"run": "apple", "case": "lapse", "arm": "B", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2"], "choice": "2"}
+{"run": "apple", "case": "quote", "arm": "B", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "2"}
+{"run": "apple", "case": "policy", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "which", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "quote", "arm": "D", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "noise", "arm": "C", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["6", "4", "8", "5", "2"], "choice": "5"}
+{"run": "apple", "case": "move", "arm": "C", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["4", "1", "3", "2"], "choice": "4"}
+{"run": "apple", "case": "rail", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "rail", "arm": "B", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "3"}
+{"run": "apple", "case": "pending", "arm": "D", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "pending", "arm": "B", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "2"}
+{"run": "apple", "case": "absent", "arm": "B", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "1"}
+{"run": "apple", "case": "which", "arm": "D", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "quote", "arm": "D", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "tie", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "grant", "arm": "B", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "1"}
+{"run": "apple", "case": "other", "arm": "D", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "noise", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "quote", "arm": "C", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "3", "2"], "choice": "2"}
+{"run": "apple", "case": "repeat", "arm": "C", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3", "4"], "choice": "1"}
+{"run": "apple", "case": "erase", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "stock", "arm": "C", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "1"], "choice": "2"}
+{"run": "apple", "case": "policy", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "ceil", "arm": "C", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "3", "1"], "choice": "3"}
+{"run": "apple", "case": "correction", "arm": "C", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["3", "4", "1", "2"], "choice": "1"}
+{"run": "apple", "case": "beach", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "redEye", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "absent", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "lapse", "arm": "C", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2"], "choice": "2"}
+{"run": "apple", "case": "carry", "arm": "B", "rep": 2, "size": 0, "failure": "reader", "error": null, "ids": ["1", "2", "3", "4"], "choice": "2"}
+{"run": "apple", "case": "exception", "arm": "B", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2"], "choice": "1"}
+{"run": "apple", "case": "absent", "arm": "D", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2"], "choice": "1"}
+{"run": "apple", "case": "reverse", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "carrier", "arm": "B", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "1"}
+{"run": "apple", "case": "erase", "arm": "B", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "3"], "choice": "2"}
+{"run": "apple", "case": "lapse", "arm": "D", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "erase", "arm": "D", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "grant", "arm": "C", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "1"}
+{"run": "apple", "case": "tie", "arm": "B", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "1"}
+{"run": "apple", "case": "inject", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "ceil", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "which", "arm": "C", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["3", "1", "2"], "choice": "1"}
+{"run": "apple", "case": "other", "arm": "C", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2"], "choice": "2"}
+{"run": "apple", "case": "old", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "redEye", "arm": "C", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "1", "3"], "choice": "2"}
+{"run": "apple", "case": "reverse", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "quote", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "negative", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "inject", "arm": "B", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "3"}
+{"run": "apple", "case": "ceil", "arm": "B", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "3"}
+{"run": "apple", "case": "noise", "arm": "C", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["6", "4", "8", "5", "2"], "choice": "5"}
+{"run": "apple", "case": "inject", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "stock", "arm": "C", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "1"], "choice": "2"}
+{"run": "apple", "case": "other", "arm": "C", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2"], "choice": "2"}
+{"run": "apple", "case": "hub", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "pending", "arm": "C", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "2"}
+{"run": "apple", "case": "carry", "arm": "D", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "lapse", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "exception", "arm": "D", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1"], "choice": "1"}
+{"run": "apple", "case": "late", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "which", "arm": "C", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["3", "1", "2"], "choice": "1"}
+{"run": "apple", "case": "rail", "arm": "B", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "3"}
+{"run": "apple", "case": "late", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "correction", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "once", "arm": "C", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "3"}
+{"run": "apple", "case": "long", "arm": "B", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "3", "4", "5", "6", "7", "8", "9"], "choice": "2"}
+{"run": "apple", "case": "once", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "carrier", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "move", "arm": "C", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["4", "1", "3", "2"], "choice": "4"}
+{"run": "apple", "case": "ceil", "arm": "C", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "3", "1"], "choice": "3"}
+{"run": "apple", "case": "other", "arm": "D", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "negative", "arm": "C", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "1"}
+{"run": "apple", "case": "tie", "arm": "B", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "1"}
+{"run": "apple", "case": "tie", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "negative", "arm": "B", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "1"}
+{"run": "apple", "case": "absent", "arm": "D", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2"], "choice": "1"}
+{"run": "apple", "case": "exception", "arm": "D", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1"], "choice": "1"}
+{"run": "apple", "case": "carrier", "arm": "B", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "1"}
+{"run": "apple", "case": "move", "arm": "B", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3", "4"], "choice": "4"}
+{"run": "apple", "case": "long", "arm": "B", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "3", "4", "5", "6", "7", "8", "9"], "choice": "2"}
+{"run": "apple", "case": "noise", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "repeat", "arm": "B", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3", "4"], "choice": "1"}
+{"run": "apple", "case": "shared", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "reverse", "arm": "C", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["3", "2", "1", "4"], "choice": "2"}
+{"run": "apple", "case": "other", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "rail", "arm": "C", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["3", "1", "2"], "choice": "3"}
+{"run": "apple", "case": "withdraw", "arm": "B", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "3"], "choice": "2"}
+{"run": "apple", "case": "compare", "arm": "D", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["3"], "choice": "3"}
+{"run": "apple", "case": "carry", "arm": "C", "rep": 2, "size": 0, "failure": "reader", "error": null, "ids": ["2", "1", "4", "3"], "choice": "2"}
+{"run": "apple", "case": "guest", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "exception", "arm": "C", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "1"], "choice": "2"}
+{"run": "apple", "case": "exception", "arm": "D", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1"], "choice": "1"}
+{"run": "apple", "case": "lapse", "arm": "B", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2"], "choice": "2"}
+{"run": "apple", "case": "pending", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "ceil", "arm": "C", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "3", "1"], "choice": "3"}
+{"run": "apple", "case": "reverse", "arm": "B", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3", "4"], "choice": "2"}
+{"run": "apple", "case": "erase", "arm": "C", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "3"], "choice": "2"}
+{"run": "apple", "case": "erase", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "tie", "arm": "B", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "1"}
+{"run": "apple", "case": "negative", "arm": "D", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "pending", "arm": "D", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "move", "arm": "B", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3", "4"], "choice": "4"}
+{"run": "apple", "case": "long", "arm": "C", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["3", "2", "8", "6", "4"], "choice": "2"}
+{"run": "apple", "case": "pending", "arm": "C", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "2"}
+{"run": "apple", "case": "long", "arm": "C", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["3", "2", "8", "6", "4"], "choice": "2"}
+{"run": "apple", "case": "quote", "arm": "C", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "3", "2"], "choice": "2"}
+{"run": "apple", "case": "once", "arm": "B", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "3"}
+{"run": "apple", "case": "shared", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "withdraw", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "long", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "rail", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "move", "arm": "B", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3", "4"], "choice": "4"}
+{"run": "apple", "case": "withdraw", "arm": "C", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "3"], "choice": "2"}
+{"run": "apple", "case": "withdraw", "arm": "D", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "inject", "arm": "B", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "3"}
+{"run": "apple", "case": "move", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "late", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "withdraw", "arm": "B", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "3"], "choice": "2"}
+{"run": "apple", "case": "redEye", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "stock", "arm": "C", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "1"], "choice": "2"}
+{"run": "apple", "case": "carry", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "withdraw", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "once", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "ceil", "arm": "B", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "3"}
+{"run": "apple", "case": "rail", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "shared", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "negative", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "redEye", "arm": "B", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "2"}
+{"run": "apple", "case": "withdraw", "arm": "D", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "which", "arm": "D", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "quote", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "reverse", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "lapse", "arm": "C", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2"], "choice": "2"}
+{"run": "apple", "case": "long", "arm": "C", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["3", "2", "8", "6", "4"], "choice": "2"}
+{"run": "apple", "case": "exception", "arm": "C", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "1"], "choice": "2"}
+{"run": "apple", "case": "grant", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "redEye", "arm": "B", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "2"}
+{"run": "apple", "case": "exception", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "beach", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "quote", "arm": "B", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "2"}
+{"run": "apple", "case": "rail", "arm": "C", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["3", "1", "2"], "choice": "3"}
+{"run": "apple", "case": "carry", "arm": "D", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "quote", "arm": "B", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "2"}
+{"run": "apple", "case": "which", "arm": "C", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["3", "1", "2"], "choice": "1"}
+{"run": "apple", "case": "reverse", "arm": "B", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3", "4"], "choice": "2"}
+{"run": "apple", "case": "correction", "arm": "C", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["3", "4", "1", "2"], "choice": "1"}
+{"run": "apple", "case": "redEye", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "tie", "arm": "C", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "1", "3"], "choice": "1"}
+{"run": "apple", "case": "tie", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "repeat", "arm": "B", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3", "4"], "choice": "1"}
+{"run": "apple", "case": "negative", "arm": "C", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "1"}
+{"run": "apple", "case": "which", "arm": "B", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "2"}
+{"run": "apple", "case": "rail", "arm": "C", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["3", "1", "2"], "choice": "3"}
+{"run": "apple", "case": "pending", "arm": "B", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "2"}
+{"run": "apple", "case": "once", "arm": "C", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "3"}
+{"run": "apple", "case": "repeat", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "old", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "noChange", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "correction", "arm": "C", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["3", "4", "1", "2"], "choice": "1"}
+{"run": "apple", "case": "other", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "lapse", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "stock", "arm": "B", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2"], "choice": "2"}
+{"run": "apple", "case": "absent", "arm": "C", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "3", "2"], "choice": "1"}
+{"run": "apple", "case": "which", "arm": "B", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "2"}
+{"run": "apple", "case": "erase", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "grant", "arm": "C", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "1"}
+{"run": "apple", "case": "grant", "arm": "D", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "noise", "arm": "C", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["6", "4", "8", "5", "2"], "choice": "5"}
+{"run": "apple", "case": "inject", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "pending", "arm": "C", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "2"}
+{"run": "apple", "case": "withdraw", "arm": "C", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "3"], "choice": "2"}
+{"run": "apple", "case": "carrier", "arm": "B", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "1"}
+{"run": "apple", "case": "carry", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "policy", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "ceil", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "grant", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "withdraw", "arm": "C", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "3"], "choice": "2"}
+{"run": "apple", "case": "move", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "stock", "arm": "D", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "ceil", "arm": "B", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "3"}
+{"run": "apple", "case": "exception", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "carry", "arm": "B", "rep": 0, "size": 0, "failure": "reader", "error": null, "ids": ["1", "2", "3", "4"], "choice": "2"}
+{"run": "apple", "case": "stock", "arm": "D", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "noise", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "guest", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "rail", "arm": "B", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "3"}
+{"run": "apple", "case": "absent", "arm": "C", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "3", "2"], "choice": "1"}
+{"run": "apple", "case": "grant", "arm": "D", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "stock", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "negative", "arm": "D", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "reverse", "arm": "C", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["3", "2", "1", "4"], "choice": "2"}
+{"run": "apple", "case": "lapse", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "carry", "arm": "C", "rep": 0, "size": 0, "failure": "reader", "error": null, "ids": ["2", "1", "4", "3"], "choice": "2"}
+{"run": "apple", "case": "erase", "arm": "C", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "3"], "choice": "2"}
+{"run": "apple", "case": "inject", "arm": "B", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "3"}
+{"run": "apple", "case": "quote", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "withdraw", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "pending", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "erase", "arm": "D", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "erase", "arm": "C", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "3"], "choice": "2"}
+{"run": "apple", "case": "lapse", "arm": "B", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2"], "choice": "2"}
+{"run": "apple", "case": "negative", "arm": "B", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "1"}
+{"run": "apple", "case": "stock", "arm": "D", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "other", "arm": "D", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "lapse", "arm": "D", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "beach", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "pending", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "exception", "arm": "B", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2"], "choice": "1"}
+{"run": "apple", "case": "old", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "absent", "arm": "B", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "1"}
+{"run": "apple", "case": "inject", "arm": "C", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "3"}
+{"run": "apple", "case": "move", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "grant", "arm": "B", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "1"}
+{"run": "apple", "case": "other", "arm": "B", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2"], "choice": "2"}
+{"run": "apple", "case": "exception", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "noChange", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "once", "arm": "B", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "3"}
+{"run": "apple", "case": "exception", "arm": "C", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "1"], "choice": "2"}
+{"run": "apple", "case": "relearn", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "which", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "repeat", "arm": "C", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3", "4"], "choice": "1"}
+{"run": "apple", "case": "erase", "arm": "B", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "3"], "choice": "2"}
+{"run": "apple", "case": "grant", "arm": "C", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "1"}
+{"run": "apple", "case": "reverse", "arm": "B", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3", "4"], "choice": "2"}
+{"run": "apple", "case": "compare", "arm": "D", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["3"], "choice": "3"}
+{"run": "apple", "case": "long", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "long", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "absent", "arm": "D", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2"], "choice": "1"}
+{"run": "apple", "case": "negative", "arm": "B", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "1"}
+{"run": "apple", "case": "pending", "arm": "B", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "2"}
+{"run": "apple", "case": "pending", "arm": "D", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "ceil", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "repeat", "arm": "C", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3", "4"], "choice": "1"}
+{"run": "apple", "case": "negative", "arm": "D", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "erase", "arm": "D", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "repeat", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "erase", "arm": "B", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "3"], "choice": "2"}
+{"run": "apple", "case": "grant", "arm": "D", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "stock", "arm": "B", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2"], "choice": "2"}
+{"run": "apple", "case": "hub", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "absent", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "other", "arm": "B", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2"], "choice": "2"}
+{"run": "apple", "case": "carry", "arm": "B", "rep": 1, "size": 0, "failure": "reader", "error": null, "ids": ["1", "2", "3", "4"], "choice": "2"}
+{"run": "apple", "case": "stock", "arm": "B", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2"], "choice": "2"}
+{"run": "apple", "case": "repeat", "arm": "B", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3", "4"], "choice": "1"}
+{"run": "apple", "case": "carrier", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "which", "arm": "B", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "2"}
+{"run": "apple", "case": "other", "arm": "B", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2"], "choice": "2"}
+{"run": "apple", "case": "compare", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "redEye", "arm": "B", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "2"}
+{"run": "apple", "case": "tie", "arm": "C", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "1", "3"], "choice": "1"}
+{"run": "apple", "case": "negative", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "grant", "arm": "B", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "1"}
+{"run": "apple", "case": "carry", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "absent", "arm": "B", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "1"}
+{"run": "apple", "case": "which", "arm": "D", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "other", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "redEye", "arm": "C", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "1", "3"], "choice": "2"}
+{"run": "apple", "case": "carry", "arm": "C", "rep": 1, "size": 0, "failure": "reader", "error": null, "ids": ["2", "1", "4", "3"], "choice": "2"}
+{"run": "apple", "case": "compare", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "noChange", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "tie", "arm": "C", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "1", "3"], "choice": "1"}
+{"run": "apple", "case": "stock", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "relearn", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "exception", "arm": "B", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2"], "choice": "1"}
+{"run": "apple", "case": "quote", "arm": "D", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "withdraw", "arm": "B", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "3"], "choice": "2"}
+{"run": "apple", "case": "inject", "arm": "C", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "3"}
+{"run": "apple", "case": "compare", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "hub", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "guest", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "redEye", "arm": "C", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "1", "3"], "choice": "2"}
+{"run": "apple", "case": "carry", "arm": "D", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "long", "arm": "B", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2", "3", "4", "5", "6", "7", "8", "9"], "choice": "2"}
+{"run": "apple", "case": "negative", "arm": "C", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "1"}
+{"run": "apple", "case": "lapse", "arm": "C", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2"], "choice": "2"}
+{"run": "apple", "case": "relearn", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "inject", "arm": "C", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "3"}
+{"run": "apple", "case": "which", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "withdraw", "arm": "D", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "quote", "arm": "C", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "3", "2"], "choice": "2"}
+{"run": "apple", "case": "repeat", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "grant", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "other", "arm": "C", "rep": 0, "size": 0, "failure": "irrelevant", "error": null, "ids": ["2"], "choice": "2"}
+{"run": "apple", "case": "absent", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "lapse", "arm": "D", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "once", "arm": "C", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "3"}
+{"run": "apple", "case": "correction", "arm": "A", "rep": 2, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "reverse", "arm": "C", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["3", "2", "1", "4"], "choice": "2"}
+{"run": "apple", "case": "correction", "arm": "A", "rep": 0, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "apple", "case": "once", "arm": "B", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "2", "3"], "choice": "3"}
+{"run": "apple", "case": "move", "arm": "C", "rep": 2, "size": 0, "failure": "irrelevant", "error": null, "ids": ["4", "1", "3", "2"], "choice": "4"}
+{"run": "apple", "case": "absent", "arm": "C", "rep": 1, "size": 0, "failure": "irrelevant", "error": null, "ids": ["1", "3", "2"], "choice": "1"}
+{"run": "apple", "case": "once", "arm": "A", "rep": 1, "size": 0, "failure": "unsupported", "error": null, "ids": [], "choice": "1"}
+{"run": "speechless", "case": "hub", "arm": "B", "rep": 0, "size": 250, "failure": "missing", "error": null, "ids": ["244", "245", "246", "247", "248", "249", "250"], "choice": "247"}
+{"run": "speechless", "case": "long", "arm": "B", "rep": 0, "size": 100, "failure": "missing", "error": null, "ids": ["93", "94", "95", "96", "97", "98", "99", "100"], "choice": "94"}
+{"run": "speechless", "case": "noise", "arm": "B", "rep": 0, "size": 500, "failure": "missing", "error": null, "ids": ["494", "495", "496", "497", "498", "499", "500"], "choice": "495"}
+{"run": "speechless", "case": "hub", "arm": "B", "rep": 0, "size": 100, "failure": "missing", "error": null, "ids": ["93", "94", "95", "96", "97", "98", "99", "100"], "choice": "94"}
+{"run": "speechless", "case": "hub", "arm": "B", "rep": 0, "size": 50, "failure": "missing", "error": null, "ids": ["43", "44", "45", "46", "47", "48", "49", "50"], "choice": "47"}
+{"run": "speechless", "case": "long", "arm": "B", "rep": 0, "size": 500, "failure": "missing", "error": null, "ids": ["494", "495", "496", "497", "498", "499", "500"], "choice": "496"}
+{"run": "speechless", "case": "noise", "arm": "B", "rep": 0, "size": 250, "failure": "missing", "error": null, "ids": ["244", "245", "246", "247", "248", "249", "250"], "choice": "244"}
+{"run": "speechless", "case": "noise", "arm": "B", "rep": 0, "size": 100, "failure": "missing", "error": null, "ids": ["93", "94", "95", "96", "97", "98", "99", "100"], "choice": "94"}
+{"run": "speechless", "case": "hub", "arm": "B", "rep": 0, "size": 10, "failure": "irrelevant", "error": null, "ids": ["3", "4", "5", "6", "7", "8", "9", "10"], "choice": "3"}
+{"run": "speechless", "case": "long", "arm": "B", "rep": 0, "size": 10, "failure": "irrelevant", "error": null, "ids": ["3", "4", "5", "6", "7", "8", "9", "10"], "choice": "3"}
+{"run": "speechless", "case": "hub", "arm": "B", "rep": 0, "size": 500, "failure": "missing", "error": null, "ids": ["494", "495", "496", "497", "498", "499", "500"], "choice": "495"}
+{"run": "speechless", "case": "repeat", "arm": "B", "rep": 0, "size": 50, "failure": "missing", "error": null, "ids": ["43", "44", "45", "46", "47", "48", "49", "50"], "choice": "43"}
+{"run": "speechless", "case": "repeat", "arm": "B", "rep": 0, "size": 500, "failure": "missing", "error": null, "ids": ["494", "495", "496", "497", "498", "499", "500"], "choice": "494"}
+{"run": "speechless", "case": "long", "arm": "B", "rep": 0, "size": 250, "failure": "missing", "error": null, "ids": ["244", "245", "246", "247", "248", "249", "250"], "choice": "244"}
+{"run": "speechless", "case": "noise", "arm": "B", "rep": 0, "size": 10, "failure": "irrelevant", "error": null, "ids": ["3", "4", "5", "6", "7", "8", "9", "10"], "choice": "5"}
+{"run": "speechless", "case": "noise", "arm": "B", "rep": 0, "size": 50, "failure": "missing", "error": null, "ids": ["43", "44", "45", "46", "47", "48", "49", "50"], "choice": "44"}
+{"run": "speechless", "case": "repeat", "arm": "B", "rep": 0, "size": 250, "failure": "missing", "error": null, "ids": ["244", "245", "246", "247", "248", "249", "250"], "choice": "244"}
+{"run": "speechless", "case": "repeat", "arm": "B", "rep": 0, "size": 100, "failure": "missing", "error": null, "ids": ["93", "94", "95", "96", "97", "98", "99", "100"], "choice": "94"}
+{"run": "speechless", "case": "repeat", "arm": "B", "rep": 0, "size": 10, "failure": "irrelevant", "error": null, "ids": ["3", "4", "5", "6", "7", "8", "9", "10"], "choice": "3"}
+{"run": "speechless", "case": "long", "arm": "B", "rep": 0, "size": 50, "failure": "missing", "error": null, "ids": ["43", "44", "45", "46", "47", "48", "49", "50"], "choice": "44"}
