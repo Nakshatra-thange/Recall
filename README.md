@@ -1,14 +1,14 @@
 # RECALL
 
-Phase 3 adds durable, approval-gated simulated reservations to the offline text travel agent. It explores how to keep a conversation consistent when a caller gives partial instructions or changes a request. All prices and availability are simulated. No real booking, payment or voice service is connected.
+Phase 4 adds a LiveKit worker and React console to a travel agent with persistent memory and approval-gated simulated reservations. It explores how to keep a conversation consistent when a caller gives partial instructions or changes a request. All prices and availability are simulated. No real booking or payment is supported. LiveKit Cloud and Sarvam remain unverified.
 
 ## Run from the repository root
 
 Use Python 3.11+ and uv. The first sync downloads dependencies. After setup the agent and tests work offline with no keys.
 
 ```sh
-uv sync --locked --python 3.12
-source .venv/bin/activate
+UV_PROJECT_ENVIRONMENT=.voice-venv uv sync --locked --python 3.12 --managed-python
+source .voice-venv/bin/activate
 export PYTHONPATH=src
 python -m recall.cli
 ```
@@ -109,6 +109,70 @@ RECALL_DB_TEST=1 python eval/durable.py
 
 The evaluation writes two synthetic traces under docs and prints JSON. It intentionally terminates child interpreters against recall_test. See [implementation](docs/PHASE3_IMPLEMENTATION.md), [execution walkthrough](docs/DURABLE_EXECUTION_UNDER_THE_HOOD.md), [failure matrix](docs/FAILURE_MATRIX.md) and [measurement report](docs/PHASE3_EVALUATION.md).
 
+## Phase 4 voice and text console
+
+Use Node 22.12+ and a native Python 3.12. The earlier Intel Python on this Apple Silicon Mac lacks a compatible ONNX Runtime wheel. Use the native environment above. After starting the databases and exporting .env, build the React console once.
+
+```sh
+npm ci --prefix web
+npm run build --prefix web
+python -m uvicorn recall.voice.server:app --host 127.0.0.1 --port 8090
+```
+
+Open [the local console](http://127.0.0.1:8090) and select Connect. Text works without speech credentials. The server uses one synthetic account from RECALL_DEV_USER. With no POSTGRES_PASSWORD, text uses session-local memory and durable requests are unavailable. Use the console on loopback only.
+
+For LiveKit, set LIVEKIT_URL, LIVEKIT_API_KEY, LIVEKIT_API_SECRET and SARVAM_API_KEY privately in .env. Specify RECALL_STT_MODEL and RECALL_TTS_MODEL using the examples in .env.example. Restart the server after changes. In another terminal run the worker with the same environment.
+
+```sh
+source .voice-venv/bin/activate
+export PYTHONPATH=src
+set -a
+source .env
+set +a
+python -m recall.voice.worker dev
+```
+
+Select Enable microphone and grant browser permission. Default endpointing uses Silero. RECALL_TURN=multilingual requires the LiveKit detector weights already provisioned. For independent spoken approval verification set RECALL_CONFIRM_MODEL to an existing local faster-whisper model directory. Without that verifier use the typed confirmation. This room path has not been tested with cloud credentials.
+
+### Demonstrations
+
+1. Say or type “I usually travel from Pune and prefer evening flights.” Disconnect, reconnect and ask “Find me a flight to Bangalore tomorrow.” Inspect retrieved evidence. Try “This time I need a morning flight” and then “From now on, I prefer morning flights.”
+2. Start “Reserve a flight from Pune to Goa tomorrow” and “Select first”. Review the simulated terms. Disconnect and reconnect before the five-minute deadline. Say “Continue” to review the pending proposal. After it finishes, use the approval control or “I approve this simulated reservation.” Ambiguous speech must not execute a reservation.
+3. During an ordinary search response, change destination with “Change destination to Mumbai.” The browser shows conversation, travel state, memory, workflow, latency and trace panels. Text before joining a room and the worker have separate conversation threads.
+
+### Reproduce checks
+
+```sh
+export PYTHONPATH=src:.
+RECALL_DB_TEST=1 pytest -q
+RECALL_DB_TEST=1 python eval/voice.py
+ruff format --check .
+ruff check .
+mypy src tests eval
+```
+
+With the web server running and CHROMIUM set to an installed Chromium executable, use npm test --prefix web. The smoke test uses text. For the optional Apple model on a compatible Mac with Apple Intelligence available, build the helper below. Export RECALL_APPLE_BIN in the console or worker shell only when intentionally using this provider.
+
+```sh
+swiftc -parse-as-library tools/RecallModel.swift -o /tmp/recall-model
+RECALL_APPLE_BIN=/tmp/recall-model python eval/llm_dev.py
+```
+
+An alternative is RECALL_LLM_URL pointing to an OpenAI-compatible chat completions endpoint, RECALL_LLM_MODEL and optional RECALL_LLM_KEY. Never set these for ordinary regression tests. A real endpoint can transmit text externally and incur costs.
+
+Optional local provider checks require existing Hugging Face snapshots of Systran/faster-whisper-base and sentence-transformers/all-MiniLM-L6-v2. The speech script also uses macOS say and afconvert. The embedding extra installs CPU inference libraries. No pretrained model weights are downloaded by these checks.
+
+```sh
+export HF_HUB_OFFLINE=1
+python eval/speech.py /tmp/recall-voice-demo
+UV_PROJECT_ENVIRONMENT=.voice-venv uv sync --locked --extra local-embeddings
+python eval/local_models.py
+```
+
+For persistent real embeddings, separately provide a compatible /embed endpoint on 127.0.0.1:8080. Configure RECALL_EMBED_ID with its model and revision. With writes paused, run python -m recall.memory.reindex --user demo for each authorized synthetic user whose existing vectors should switch. The default uses synthetic embeddings.
+
+Read the [implementation](docs/PHASE4_IMPLEMENTATION.md), [voice walkthrough](docs/VOICE_INTEGRATION_UNDER_THE_HOOD.md), [cancellation design](docs/INTERRUPTION_AND_CANCELLATION.md), [latency report](docs/VOICE_LATENCY.md) and [evaluation](docs/VOICE_EVALUATION.md).
+
 ## Fixed-clock demo
 
 ```text
@@ -128,4 +192,4 @@ Try “budget 3150”, “clear budget”, “evening”, “2 passengers”, �
 
 A compiled LangGraph workflow merges validated slot changes, asks for missing information and dispatches read-only ToolNode calls. Process-local checkpoints distinguish users and threads. Restarting clears ordinary chat state. Explicit reservation workflows use PostgreSQL. PostgreSQL memories survive independently. See the [implementation](docs/PHASE1_IMPLEMENTATION.md), [execution guide](docs/LANGGRAPH_UNDER_THE_HOOD.md) and [progress](docs/PROGRESS.md).
 
-Later phases propose LiveKit voice and controlled experiments. Read the [architecture](docs/ARCHITECTURE.md), [research](docs/RESEARCH.md), [evaluation plan](docs/EVALUATION.md), [gates](docs/BUILD_PHASES.md) and [engineering rules](AGENTS.md).
+Phase 5 controlled experiments remain planned. Read the [architecture](docs/ARCHITECTURE.md), [research](docs/RESEARCH.md), [evaluation plan](docs/EVALUATION.md), [gates](docs/BUILD_PHASES.md) and [engineering rules](AGENTS.md).

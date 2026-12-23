@@ -1,13 +1,13 @@
 # Project progress
 
-Phase 2 acceptance audit passed. Phase 3 locally verified. Stop before Phase 4 pending explicit approval.
+Phase 3 approved. Phase 4 locally verified with cloud testing blocked. Phase 5 requires explicit approval.
 
 | Phase | Status | Evidence required to exit |
 | --- | --- | --- |
 | 1 — Stateful LangGraph foundations | Complete | Six text scripts, isolation and bounded traces |
 | 2 — Persistent memory architecture | Complete | Scoped memory fixtures and retrieval measurements |
 | 3 — Durable execution and recovery | Complete | Crash, authorization and concurrency traces |
-| 4 — Real-time voice integration | Planned | Audio replay and cancellation timing |
+| 4 — Real-time voice integration | Local checks passed, cloud blocked | Audio replay and cancellation timing |
 | 5 — Evaluation and research | Planned | Paired A–D report and reproducible runs |
 
 Use the [phase gates](BUILD_PHASES.md). For every update record scope, revision, commands, pass and failure counts, measured metrics, limitations, outstanding decisions and approval status.
@@ -59,3 +59,11 @@ The original 51 tests passed with RECALL_DB_TEST=1 including PostgreSQL rollback
 Baseline 562094f. Added a durable reservation graph, owner registry, advisory locking, exact approval binding, async PostgreSQL checkpoints, external simulation and recovery commands. See [implementation](PHASE3_IMPLEMENTATION.md), [failure evidence](FAILURE_MATRIX.md) and [measurements](PHASE3_EVALUATION.md).
 
 During verification, multi-statement setup needed prepare=False, and nested runtime and pipeline conflicts required a separate search context and saver connection. A repeat run exposed a fixed delayed-receipt fixture reference (one failure, 79 passes). The fixture now uses a workflow-specific reference. The full RECALL_DB_TEST=1 pytest -q rerun passed 80 tests with zero skips, followed by a second passing delayed-receipt test on the same database. The CLI PostgreSQL task-list smoke test passed. The 16-case evaluation matched every expected outcome including all seven abrupt exits. Ruff format, lint, strict mypy and earlier phase evaluation replays were verified locally. No remote CI run. No real booking, caller authentication, voice, distributed failover or production reliability guarantee. Explicit approval is required for Phase 4.
+
+## Phase 4 evidence
+
+Preflight 59da09c was clean. All 80 PostgreSQL tests passed. No LiveKit, Sarvam or hosted model credentials were configured. The native Python environment resolves the Intel wheel failure. The React build warns about a large bundle. The Swift helper uses dynamic schemas after the installed compiler lacked the Generable macro plugin. Local inference required native service access. See [voice evaluation](VOICE_EVALUATION.md) for earlier model failures, recognition errors and unavailable live tests.
+
+RECALL_DB_TEST=1 pytest -q passed 99 tests in 15.45 s with zero skips. Phase 1, memory, durability and voice runners reproduced deterministic scores. Ruff format, lint, strict mypy, TypeScript, Vite build, Chromium text smoke and local token checks passed. No remote CI claim. See [README](../README.md) for commands. The [latency study](VOICE_LATENCY.md) does not establish a live latency target.
+
+During the documentation pass the working tree moved to 0463e44, which already included the voice implementation and tracked origin/main. That commit and remote were preserved. No push was performed by the agent. Real-room testing, consented acoustic data, provider failures in live calls and authentication remain open. Stop before Phase 5.
