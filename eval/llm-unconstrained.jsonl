@@ -1,0 +1,4 @@
+{"expected": {"mode": "flight", "origin": "Pune", "destination": "Goa"}, "match": false, "error": "unverified"}
+{"expected": {"mode": "train", "destination": "Delhi"}, "match": false, "error": "unverified"}
+{"expected": {"destination": "Mumbai"}, "got": {"mode": "flight", "origin": "Goa", "destination": "Mumbai"}, "match": false, "seconds": 0.803}
+{"expected": {"slot": "departure", "content": "evening", "operation": "ADD"}, "got": {"slot": "departure", "content": "evening", "operation": "ADD"}, "match": true, "seconds": 0.584}

@@ -14,6 +14,7 @@ from psycopg_pool import PoolTimeout
 
 from recall.memory.policy import assemble, extract, rank, record, values
 from recall.memory.repository import Record, Repository
+from recall.timing import mark
 
 STORAGE = (Error, PoolTimeout, OSError, TimeoutError)
 PROCEDURES = {
@@ -152,6 +153,7 @@ class Memory:
             else prior.get("trip", {}).get("mode") or "clarify"
         )
         start = perf_counter()
+        mark("memory_start")
         await self.graph.ainvoke(
             {"message": msg, "prior": prior, "rows": []}, context=s
         )
@@ -190,7 +192,10 @@ class Memory:
                 if k not in prior.get("inherited", [])
             }
             recent = [x for x in prior.get("messages", []) if "prefer" not in x.lower()]
+            mark("memory_end")
+            mark("context_start")
             s.context = assemble(msg, task, proc.value, rows, recent, self.budget)
+            mark("context_end")
             s.retrieved = [r["id"] for r in s.context["evidence"]]
             await asyncio.to_thread(s.save, msg, rows)
             if s.operation in ("DELETE", "UPDATE"):

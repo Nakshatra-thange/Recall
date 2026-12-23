@@ -1,0 +1,144 @@
+{
+  "counts": {
+    "slot": [
+      11,
+      11
+    ],
+    "task": [
+      9,
+      9
+    ],
+    "barge": [
+      1,
+      1
+    ],
+    "correction": [
+      1,
+      1
+    ],
+    "recall": [
+      1,
+      1
+    ],
+    "ambiguous_blocked": [
+      1,
+      1
+    ],
+    "approval": [
+      1,
+      1
+    ]
+  },
+  "ms": {
+    "tool.asr_finalization": {
+      "n": 6,
+      "p50": 0.026,
+      "p95": 0.044
+    },
+    "tool.endpoint": {
+      "n": 6,
+      "p50": 0.034,
+      "p95": 0.058
+    },
+    "tool.memory": {
+      "n": 6,
+      "p50": 0.79,
+      "p95": 2.386
+    },
+    "tool.context": {
+      "n": 6,
+      "p50": 0.017,
+      "p95": 0.027
+    },
+    "tool.graph": {
+      "n": 6,
+      "p50": 5.153,
+      "p95": 9.525
+    },
+    "tool.tool": {
+      "n": 6,
+      "p50": 0.487,
+      "p95": 5.255
+    },
+    "tool.tts": {
+      "n": 6,
+      "p50": 0.021,
+      "p95": 0.024
+    },
+    "tool.first_audio": {
+      "n": 6,
+      "p50": 6.62,
+      "p95": 11.747
+    },
+    "ordinary.asr_finalization": {
+      "n": 5,
+      "p50": 0.026,
+      "p95": 0.031
+    },
+    "ordinary.endpoint": {
+      "n": 5,
+      "p50": 0.031,
+      "p95": 0.04
+    },
+    "ordinary.memory": {
+      "n": 5,
+      "p50": 0.787,
+      "p95": 0.944
+    },
+    "ordinary.context": {
+      "n": 5,
+      "p50": 0.012,
+      "p95": 0.02
+    },
+    "ordinary.graph": {
+      "n": 5,
+      "p50": 2.303,
+      "p95": 2.357
+    },
+    "ordinary.tts": {
+      "n": 5,
+      "p50": 0.021,
+      "p95": 0.022
+    },
+    "ordinary.first_audio": {
+      "n": 5,
+      "p50": 3.625,
+      "p95": 5.442
+    },
+    "tool.barge_detection": {
+      "n": 1,
+      "p50": 0.001,
+      "p95": 0.001
+    },
+    "tool.playback_stop": {
+      "n": 1,
+      "p50": 0.0,
+      "p95": 0.0
+    },
+    "durable.asr_finalization": {
+      "n": 8,
+      "p50": 0.03,
+      "p95": 0.047
+    },
+    "durable.endpoint": {
+      "n": 8,
+      "p50": 0.038,
+      "p95": 0.064
+    },
+    "durable.graph": {
+      "n": 7,
+      "p50": 48.141,
+      "p95": 66.594
+    },
+    "durable.tts": {
+      "n": 8,
+      "p50": 0.033,
+      "p95": 0.082
+    },
+    "durable.first_audio": {
+      "n": 8,
+      "p50": 44.478,
+      "p95": 66.806
+    }
+  }
+}

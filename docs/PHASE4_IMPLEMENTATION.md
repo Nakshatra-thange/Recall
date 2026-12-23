@@ -1,0 +1,22 @@
+# Phase 4 implementation
+
+The [worker](../src/recall/voice/worker.py) targets LiveKit Agents 1.9.7, livekit 1.3.0, livekit-api 2.1.0 and matching 1.9.7 Sarvam, Silero and turn detector plugins. The [console](../web/src/main.tsx) uses React 19, LiveKit components 2.9.26 and livekit-client 2.26.3. Locked versions are in uv.lock and web/package-lock.json. See [setup](../README.md).
+
+## Boundaries
+
+- LiveKit AgentServer connects a room job and waits for the mapped participant. AgentSession owns transport, recognition, interruption and playback. The [pipeline node hooks](https://docs.livekit.io/agents/logic/nodes/) allow RECALL to consume completed turns and send validated speech through the default TTS node. StopResponse prevents a second tool-calling agent. No audio is checkpointed.
+- [Bridge](../src/recall/voice/bridge.py) serializes requests per call, forwards normal text to Agent.turn, and translates reservation commands into Service.call. Search, preference validation and execution remain in the existing backend. The small phrase grammar recognizes two code-switched examples. This is not general Hindi understanding.
+- The [server](../src/recall/voice/server.py) serves the built React console and loopback POST endpoints. One configured synthetic user is mapped to a server-issued participant identity using the room and a keyed digest. Worker verification uses the same environment. Room grants last ten minutes. The client cannot select another user in the request body. The worker directs inspection events to the mapped participant. Browser text before joining uses its own thread. Text while joined goes through the worker. PostgreSQL-backed sessions share persistent memory and workflow ownership.
+- This is a single-developer trust boundary. Origin and host checks are not authentication against local processes. Do not expose port 8090 publicly. Server restarts discard local sessions. Explicit disconnect frees the pool. Abandoned sessions can exhaust the 12-session development limit. Keep all recordings and state synthetic.
+
+## Provider choices
+
+[Streaming STT](https://docs.livekit.io/agents/models/stt/plugins/sarvam/) and [TTS](https://docs.livekit.io/agents/models/tts/plugins/sarvam/) are configured through RECALL_STT_MODEL, RECALL_TTS_MODEL, RECALL_LANGUAGE and optionally RECALL_SPEAKER. The examples match installed SDK defaults. Account availability and performance are unverified. [Silero VAD](https://docs.livekit.io/agents/logic/turns/vad/) and 0.4 to 2.5 second endpointing are the default. [Multilingual turn detection](https://docs.livekit.io/agents/logic/turns/turn-detector/) is optional with previously provisioned weights. There is no automatic project model download step. LiveKit Cloud and Sarvam streaming remain unverified without credentials.
+
+The model provider defaults to deterministic parsing. [Remote](../src/recall/voice/model.py) supports an OpenAI-compatible streaming chat endpoint, Pydantic output checks, at most two structured attempts, six-second HTTP operation timeouts and validated tool plans. Apple uses an optional Swift helper for on-device guided generation and deterministic tool planning. Only supported fields can become slots. Personalization consumes allowlisted evidence. Persistent preference writes require agreement with deterministic extraction. Remote response tokens are buffered and compared with the verified response. Unverified phrasing is discarded. This sacrifices first-token playback for grounding. Approval and durable control never delegate to either model. Durable reservation search uses the existing deterministic agent.
+
+Embedding smoke tests use cached MiniLM, an ephemeral loopback HTTP server and the existing Local client. The model revision is part of the identifier. Normal operation defaults to deterministic embeddings. RECALL_EMBED_ID selects a separately running compatible 384-dimensional service on port 8080. PostgreSQL ignores mismatched model IDs for vector scores. Pause writes before using the [scoped migration](../src/recall/memory/reindex.py). It prepares vectors before the transaction and updates eligible rows atomically. The endpoint operator must ensure the actual model matches its configured ID.
+
+## Evidence
+
+See [the code path](VOICE_INTEGRATION_UNDER_THE_HOOD.md), [interruption rules](INTERRUPTION_AND_CANCELLATION.md), [latency](VOICE_LATENCY.md) and [evaluation](VOICE_EVALUATION.md). No controlled Phase 5 study was performed.

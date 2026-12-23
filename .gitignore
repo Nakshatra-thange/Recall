@@ -6,3 +6,7 @@ __pycache__/
 .*_cache/
 *.egg-info/
 dist/
+
+.voice-venv/
+web/node_modules/
+web/dist/

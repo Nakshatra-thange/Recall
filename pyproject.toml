@@ -9,6 +9,16 @@ dependencies=[
     "psycopg[binary,pool]>=3.2,<4",
     "langgraph-checkpoint-postgres>=3.3.0",
     "fastapi>=0.168.4",
+    "livekit-agents[sarvam,silero,turn-detector]>=1.4,<2",
+    "uvicorn>=0.58.0",
+    "httpx>=0.29.0",
+    "faster-whisper>=1.2.1",
+]
+
+[project.optional-dependencies]
+local-embeddings = [
+    "safetensors>=0.8.0",
+    "torch>=2.5",
 ]
 [dependency-groups]
 dev=["pytest>=8","ruff","mypy"]

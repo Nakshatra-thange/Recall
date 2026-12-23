@@ -26,17 +26,25 @@ class Synthetic:
 
 
 class Local:
-    model = "sentence-transformers/all-MiniLM-L6-v2"
+    def __init__(
+        self,
+        model: str = "sentence-transformers/all-MiniLM-L6-v2",
+        url: str = "http://127.0.0.1:8080/embed",
+    ):
+        self.model = model
+        self.url = url
 
     def batch(self, texts: list[str]) -> list[list[float]]:
         req = Request(
-            "http://127.0.0.1:8080/embed",
+            self.url,
             data=json.dumps({"inputs": texts}).encode(),
             headers={"Content-Type": "application/json"},
         )
         with urlopen(req, timeout=2) as r:
             rows: list[list[float]] = json.load(r)
-        if len(rows) != len(texts):
+        if len(rows) != len(texts) or any(
+            len(v) != 384 or not all(math.isfinite(x) for x in v) for v in rows
+        ):
             raise ValueError("invalid batch")
         return rows
 

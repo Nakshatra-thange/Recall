@@ -262,6 +262,7 @@ class Service:
             )
             return {
                 "workflow_id": wid,
+                "request_id": run.request,
                 "thread_id": w["thread_id"],
                 "version": w["version"],
                 "status": status,

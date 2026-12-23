@@ -1,0 +1,11 @@
+[
+{"case":"single","lines":["flight from Pune to Bangalore tomorrow"],"slots":{"destination":"Bangalore","origin":"Pune"},"expected":"Simulated"},
+{"case":"fill","lines":["flight to Goa","Pune","tomorrow"],"slots":{"origin":"Pune","destination":"Goa"},"expected":"Simulated"},
+{"case":"correction","lines":["flight from Pune to Goa tomorrow","change destination to Mumbai"],"slots":{"origin":"Pune","destination":"Mumbai"},"expected":"Simulated","interrupt":true},
+{"case":"recall","lines":["I usually travel from Pune and prefer evening flights.","Find me a flight to Bangalore tomorrow."],"new_call":true,"slots":{"origin":"Pune","departure":"evening"},"expected":"Simulated"},
+{"case":"ambiguous","lines":["actually make it Mumbai"],"expected":"Specify"},
+{"case":"hinglish","lines":["Mujhe Pune se Goa ki flight chahiye kal"],"slots":{"origin":"Pune","destination":"Goa"},"expected":"Simulated"},
+{"case":"mix","lines":["Kal Bangalore ke liye flight chahiye"],"slots":{"destination":"Bangalore"},"expected":"Where"},
+{"case":"approval","lines":["reserve flight from Pune to Goa tomorrow","select first","continue","yes","I approve this simulated reservation"],"durable":true,"expected":"verified"},
+{"case":"reject","lines":["reserve flight from Pune to Goa tomorrow","select first","I reject this simulated reservation"],"durable":true,"expected":"cancelled"}
+]

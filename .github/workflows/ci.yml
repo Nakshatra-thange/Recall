@@ -16,3 +16,4 @@ jobs:
           PYTHONPATH=src python -m recall.scenarios
           PYTHONPATH=src python -m recall.evaluate_memory dev
           PYTHONPATH=src python -m recall.evaluate_memory heldout
+          cd web && npm ci && npm run build

@@ -17,6 +17,7 @@ from recall.agent.state import State
 from recall.domain.travel import Decision, Trip, merge
 from recall.memory.flow import Memory, Session
 from recall.providers.mock import Call, Mock, Provider
+from recall.timing import mark
 from recall.tools.travel import Result, Temporary, registry, retryable, schemas
 
 Update = dict[str, Any]
@@ -87,7 +88,11 @@ class Agent:
             start = datetime.now(UTC).isoformat()
             tick = perf_counter()
             try:
+                if name == "execute":
+                    mark("tool_start")
                 u, nxt = await fn(s)
+                if name == "execute":
+                    mark("tool_end")
             except (ValueError, TypeError, OverflowError):
                 u, nxt = failure("invalid input or model output"), END
             steps = s["steps"] + 1
@@ -132,11 +137,14 @@ class Agent:
                 "status": "memory",
                 "intent": "memory",
             }, END
-        d = Decision.model_validate(
-            self.model.interpret(
-                s["messages"][-1], trip, date.fromisoformat(s["today"])
-            )
+        text = s["messages"][-1]
+        today = date.fromisoformat(s["today"])
+        raw = (
+            self.model.interpret(text, trip, today)
+            if type(self.model) is Mock
+            else await asyncio.to_thread(self.model.interpret, text, trip, today)
         )
+        d = Decision.model_validate(raw)
         u: Update = {"intent": d.intent, "trip": trip.model_dump()}
         if d.intent in ("general", "ambiguous"):
             u.update(
@@ -192,7 +200,11 @@ class Agent:
         return {"status": "clarify", "response": questions[s["missing"][0]]}, END
 
     async def plan(self, s: State) -> tuple[Update, str]:
-        raw = self.model.plan(s["tool"], dict(s["args"]))
+        raw = (
+            self.model.plan(s["tool"], dict(s["args"]))
+            if type(self.model) is Mock
+            else await asyncio.to_thread(self.model.plan, s["tool"], dict(s["args"]))
+        )
         if not isinstance(raw, list) or len(raw) != 1:
             return failure("expected one call"), END
         call = Call.model_validate(raw[0])
@@ -325,6 +337,7 @@ class Agent:
         )
         trace: list[Update] = []
         self.traces[key] = trace
+        mark("graph_start")
         async for chunk in self.graph.astream(
             cast(State, initial),
             {"configurable": {"thread_id": key}, "recursion_limit": 14},
@@ -335,6 +348,7 @@ class Agent:
             trace.append(event)
             if debug:
                 print(json.dumps(event))
+        mark("graph_end")
         result = self.inspect(user, thread)
         if (
             session

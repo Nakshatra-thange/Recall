@@ -1,0 +1,6 @@
+[
+ ["Find a flight from Pune to Goa",{"mode":"flight","origin":"Pune","destination":"Goa"}],
+ ["Train to Delhi",{"mode":"train","destination":"Delhi"}],
+ ["Actually change the destination to Mumbai",{"destination":"Mumbai"}],
+ ["I prefer evening flights",{"slot":"departure","content":"evening","operation":"ADD"}]
+]
