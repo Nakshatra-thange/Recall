@@ -1,12 +1,12 @@
 # Project progress
 
-Phase 1 approved. Phase 2 locally verified. Stop before Phase 3 pending explicit approval.
+Phase 2 acceptance audit passed. Phase 3 locally verified. Stop before Phase 4 pending explicit approval.
 
 | Phase | Status | Evidence required to exit |
 | --- | --- | --- |
 | 1 — Stateful LangGraph foundations | Complete | Six text scripts, isolation and bounded traces |
 | 2 — Persistent memory architecture | Complete | Scoped memory fixtures and retrieval measurements |
-| 3 — Durable execution and recovery | Planned | Crash, authorization and concurrency traces |
+| 3 — Durable execution and recovery | Complete | Crash, authorization and concurrency traces |
 | 4 — Real-time voice integration | Planned | Audio replay and cancellation timing |
 | 5 — Evaluation and research | Planned | Paired A–D report and reproducible runs |
 
@@ -53,3 +53,9 @@ Verification commands are in the [README](../README.md). RECALL_DB_TEST=1 pytest
 ## Phase 3 preflight
 
 The original 51 tests passed with RECALL_DB_TEST=1 including PostgreSQL rollback, concurrency and process restart. Phase 1 matched the stored 11 turns and both Phase 2 splits matched their metric counts (timings excluded). Added a passing direct procedure-store and bounded evidence regression covering supersession, deletion and foreign users. Reviewed all visible Phase 2 requirements against BUILD_PHASES.md. Both retrieval paths have coverage. The truncated ending cannot be reconstructed. Hash embeddings, narrow English patterns, application-level isolation and retained tombstones remain limitations. Reviewed the untracked inventory and ignored local environment and caches. Compose uses a named volume outside Git.
+
+## Phase 3 evidence
+
+Baseline 562094f. Added a durable reservation graph, owner registry, advisory locking, exact approval binding, async PostgreSQL checkpoints, external simulation and recovery commands. See [implementation](PHASE3_IMPLEMENTATION.md), [failure evidence](FAILURE_MATRIX.md) and [measurements](PHASE3_EVALUATION.md).
+
+During verification, multi-statement setup needed prepare=False, and nested runtime and pipeline conflicts required a separate search context and saver connection. A repeat run exposed a fixed delayed-receipt fixture reference (one failure, 79 passes). The fixture now uses a workflow-specific reference. The full RECALL_DB_TEST=1 pytest -q rerun passed 80 tests with zero skips, followed by a second passing delayed-receipt test on the same database. The CLI PostgreSQL task-list smoke test passed. The 16-case evaluation matched every expected outcome including all seven abrupt exits. Ruff format, lint, strict mypy and earlier phase evaluation replays were verified locally. No remote CI run. No real booking, caller authentication, voice, distributed failover or production reliability guarantee. Explicit approval is required for Phase 4.

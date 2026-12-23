@@ -1,6 +1,6 @@
 # RECALL
 
-Phase 2 adds persistent memory to the offline text travel agent. It explores how to keep a conversation consistent when a caller gives partial instructions or changes a request. All prices and availability are simulated. There is no booking, payment, durable workflow recovery or voice service.
+Phase 3 adds durable, approval-gated simulated reservations to the offline text travel agent. It explores how to keep a conversation consistent when a caller gives partial instructions or changes a request. All prices and availability are simulated. No real booking, payment or voice service is connected.
 
 ## Run from the repository root
 
@@ -71,7 +71,43 @@ python -m recall.evaluate_memory heldout
 python eval/consolidation.py
 ```
 
-Without RECALL_DB_TEST the database integration case is explicitly skipped. See [memory implementation](docs/PHASE2_IMPLEMENTATION.md), [walkthrough](docs/MEMORY_UNDER_THE_HOOD.md), [schema](docs/MEMORY_SCHEMA.md) and [evaluation](docs/MEMORY_EVALUATION.md).
+Without RECALL_DB_TEST the database integration cases are explicitly skipped. See [memory implementation](docs/PHASE2_IMPLEMENTATION.md), [walkthrough](docs/MEMORY_UNDER_THE_HOOD.md), [schema](docs/MEMORY_SCHEMA.md) and [evaluation](docs/MEMORY_EVALUATION.md).
+
+## Phase 3 durable simulations
+
+Start the PostgreSQL CLI using the setup above. It initializes workflow tables and the official PostgreSQL checkpointer. Regular chat stays process-local. Reservation commands use durable workflow IDs. The CLI is a development console with synthetic identities.
+
+Session A, using a fresh synthetic user, can start with the following commands.
+
+```text
+/user demo3
+/reserve flight to Goa
+/tasks
+/edit WORKFLOW_ID from Pune tomorrow
+/select WORKFLOW_ID 1
+/quit
+```
+
+Replace WORKFLOW_ID with the returned ID. Relaunch python -m recall.cli --postgres in the same configured shell. Review the exact proposal before approving it.
+
+```text
+/user demo3
+/resume
+/task WORKFLOW_ID
+/approve WORKFLOW_ID APPROVAL_ID
+/actions WORKFLOW_ID
+/events WORKFLOW_ID
+/checkpoints WORKFLOW_ID
+```
+
+With several open tasks, use /resume WORKFLOW_ID. The plain input “continue my previous task” also requests discovery. Use /modify WORKFLOW_ID 2 to replace a selection, /reject WORKFLOW_ID APPROVAL_ID to decline, /cancel WORKFLOW_ID before execution or /recover WORKFLOW_ID after a crash. Use /inspect WORKFLOW_ID CHECKPOINT_ID for a snapshot and /fork WORKFLOW_ID CHECKPOINT_ID for an isolated read-only search. Expired tasks require a new workflow. /reset clears chat state only.
+
+```sh
+RECALL_DB_TEST=1 pytest -q
+RECALL_DB_TEST=1 python eval/durable.py
+```
+
+The evaluation writes two synthetic traces under docs and prints JSON. It intentionally terminates child interpreters against recall_test. See [implementation](docs/PHASE3_IMPLEMENTATION.md), [execution walkthrough](docs/DURABLE_EXECUTION_UNDER_THE_HOOD.md), [failure matrix](docs/FAILURE_MATRIX.md) and [measurement report](docs/PHASE3_EVALUATION.md).
 
 ## Fixed-clock demo
 
@@ -90,6 +126,6 @@ Try “budget 3150”, “clear budget”, “evening”, “2 passengers”, �
 
 ## Design and roadmap
 
-A compiled LangGraph workflow merges validated slot changes, asks for missing information and dispatches read-only ToolNode calls. Process-local checkpoints distinguish users and threads. Restarting clears workflow state. PostgreSQL memories survive independently. See the [implementation](docs/PHASE1_IMPLEMENTATION.md), [execution guide](docs/LANGGRAPH_UNDER_THE_HOOD.md) and [progress](docs/PROGRESS.md).
+A compiled LangGraph workflow merges validated slot changes, asks for missing information and dispatches read-only ToolNode calls. Process-local checkpoints distinguish users and threads. Restarting clears ordinary chat state. Explicit reservation workflows use PostgreSQL. PostgreSQL memories survive independently. See the [implementation](docs/PHASE1_IMPLEMENTATION.md), [execution guide](docs/LANGGRAPH_UNDER_THE_HOOD.md) and [progress](docs/PROGRESS.md).
 
-Later phases propose durable recovery, LiveKit voice and controlled experiments. Read the [architecture](docs/ARCHITECTURE.md), [research](docs/RESEARCH.md), [evaluation plan](docs/EVALUATION.md), [gates](docs/BUILD_PHASES.md) and [engineering rules](AGENTS.md).
+Later phases propose LiveKit voice and controlled experiments. Read the [architecture](docs/ARCHITECTURE.md), [research](docs/RESEARCH.md), [evaluation plan](docs/EVALUATION.md), [gates](docs/BUILD_PHASES.md) and [engineering rules](AGENTS.md).

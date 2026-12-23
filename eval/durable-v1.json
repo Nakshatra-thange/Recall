@@ -1,0 +1,6 @@
+{
+ "request":"flight from Pune to Goa tomorrow",
+ "crashes":["before_checkpoint","after_checkpoint","before_ledger","after_ledger","before_provider","after_provider","after_success"],
+ "outcomes":{"success":"COMPLETED","expired":"EXPIRED","transient":"COMPLETED","timeout_before":"COMPLETED","timeout_after":"COMPLETED","unknown":"RECONCILING","permanent":"FAILED","changed":"AWAITING_APPROVAL","unavailable":"FAILED"},
+ "version":1
+}

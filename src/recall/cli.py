@@ -6,6 +6,7 @@ from datetime import UTC, datetime
 from uuid import uuid4
 
 from recall.agent.graph import Agent
+from recall.durable.service import Service
 from recall.memory.flow import STORAGE, Memory
 from recall.memory.policy import consolidate, rank
 from recall.memory.repository import RAM, Postgres, Repository
@@ -33,6 +34,13 @@ async def main() -> None:
         return
     memory = Memory(repo)
     a = Agent(memory=memory, zone=os.getenv("RECALL_TIMEZONE", "Asia/Kolkata"))
+    service = Service(memory) if opts.postgres else None
+    if service:
+        try:
+            await service.setup()
+        except STORAGE:
+            print("Workflow database unavailable")
+            return
     thread = "main"
     while True:
         try:
@@ -41,6 +49,46 @@ async def main() -> None:
             break
         if line == "/quit":
             break
+        if line.lower() in ("continue my previous task", "continue"):
+            line = "/resume"
+        op, _, rest = line.partition(" ")
+        if op in {
+            "/reserve",
+            "/tasks",
+            "/task",
+            "/resume",
+            "/recover",
+            "/cancel",
+            "/actions",
+            "/events",
+            "/approve",
+            "/reject",
+            "/edit",
+            "/select",
+            "/modify",
+            "/checkpoints",
+            "/inspect",
+            "/fork",
+        }:
+            if not service:
+                print("Use --postgres for simulated workflows.")
+                continue
+            wid, _, arg = rest.partition(" ")
+            if op == "/reserve":
+                op, wid, arg = "/create", "", rest
+            try:
+                print(
+                    json.dumps(
+                        await service.call(user, op[1:], wid, arg),
+                        default=str,
+                        indent=2,
+                    )
+                )
+            except (ValueError, PermissionError) as exc:
+                print(exc)
+            except STORAGE:
+                print("Inspect tasks and recover before retrying.")
+            continue
         now = datetime.now(UTC)
         session = memory.last.get((user, thread))
         if line.startswith("/forget "):

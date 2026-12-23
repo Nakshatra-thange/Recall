@@ -1,0 +1,177 @@
+{
+  "metrics": {
+    "cross_session": [
+      16,
+      16
+    ],
+    "owner_rejection": [
+      16,
+      16
+    ],
+    "no_unauthorized_action": [
+      16,
+      16
+    ],
+    "scenario": [
+      16,
+      16
+    ],
+    "registry_consistency": [
+      16,
+      16
+    ],
+    "no_duplicate": [
+      16,
+      16
+    ],
+    "completion_all": [
+      11,
+      16
+    ],
+    "eligible_completion": [
+      11,
+      11
+    ],
+    "stale": [
+      2,
+      2
+    ],
+    "reconciliation": [
+      3,
+      3
+    ],
+    "unknown_held": [
+      1,
+      1
+    ],
+    "crash_recovery": [
+      7,
+      7
+    ]
+  },
+  "timing": {
+    "read_ms": {
+      "n": 158,
+      "mean": 1.846,
+      "median": 1.351
+    },
+    "write_ms": {
+      "n": 121,
+      "mean": 1.647,
+      "median": 1.085
+    },
+    "resume_ms": {
+      "n": 24,
+      "mean": 42.336,
+      "median": 37.362
+    },
+    "extra_started_nodes": {
+      "n": 7,
+      "mean": 0.714,
+      "median": 1
+    },
+    "recovery_nodes": {
+      "n": 7,
+      "mean": 0.857,
+      "median": 1
+    }
+  },
+  "cases": [
+    {
+      "case": "success",
+      "status": "COMPLETED",
+      "effects": 1,
+      "nodes": 5
+    },
+    {
+      "case": "expired",
+      "status": "EXPIRED",
+      "effects": 0,
+      "nodes": 4
+    },
+    {
+      "case": "transient",
+      "status": "COMPLETED",
+      "effects": 1,
+      "nodes": 5
+    },
+    {
+      "case": "timeout_before",
+      "status": "COMPLETED",
+      "effects": 1,
+      "nodes": 5
+    },
+    {
+      "case": "timeout_after",
+      "status": "COMPLETED",
+      "effects": 1,
+      "nodes": 5
+    },
+    {
+      "case": "unknown",
+      "status": "RECONCILING",
+      "effects": 0,
+      "nodes": 6
+    },
+    {
+      "case": "permanent",
+      "status": "FAILED",
+      "effects": 0,
+      "nodes": 5
+    },
+    {
+      "case": "changed",
+      "status": "AWAITING_APPROVAL",
+      "effects": 0,
+      "nodes": 7
+    },
+    {
+      "case": "unavailable",
+      "status": "FAILED",
+      "effects": 0,
+      "nodes": 6
+    },
+    {
+      "case": "before_checkpoint",
+      "status": "COMPLETED",
+      "effects": 1,
+      "nodes": 5
+    },
+    {
+      "case": "after_checkpoint",
+      "status": "COMPLETED",
+      "effects": 1,
+      "nodes": 5
+    },
+    {
+      "case": "before_ledger",
+      "status": "COMPLETED",
+      "effects": 1,
+      "nodes": 6
+    },
+    {
+      "case": "after_ledger",
+      "status": "COMPLETED",
+      "effects": 1,
+      "nodes": 6
+    },
+    {
+      "case": "before_provider",
+      "status": "COMPLETED",
+      "effects": 1,
+      "nodes": 6
+    },
+    {
+      "case": "after_provider",
+      "status": "COMPLETED",
+      "effects": 1,
+      "nodes": 6
+    },
+    {
+      "case": "after_success",
+      "status": "COMPLETED",
+      "effects": 1,
+      "nodes": 6
+    }
+  ]
+}

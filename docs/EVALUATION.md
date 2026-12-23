@@ -1,6 +1,6 @@
 # Evaluation protocol
 
-The comparative experiments below remain planned. See the [Phase 2 deterministic dataset and results](MEMORY_EVALUATION.md) for current infrastructure measurements.
+The comparative experiments below remain planned. The [Phase 3 evaluation](PHASE3_EVALUATION.md) separately measures workflow recovery and PostgreSQL checkpoint calls. See the [Phase 2 deterministic dataset and results](MEMORY_EVALUATION.md) for current infrastructure measurements.
 
 ## Fixtures and labels
 

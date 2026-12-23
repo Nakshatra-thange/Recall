@@ -273,7 +273,13 @@ class Agent:
         self.traces.pop(key, None)
 
     async def turn(
-        self, user: str, thread: str, text: str, debug: bool = False
+        self,
+        user: str,
+        thread: str,
+        text: str,
+        debug: bool = False,
+        *,
+        seed: Update | None = None,
     ) -> State:
         key = self.key(user, thread)
         if not text.strip() or len(text) > 1000:
@@ -300,7 +306,10 @@ class Agent:
         }
         if not self.inspect(user, thread):
             initial.update(
-                trip=Trip().model_dump(), results=[], selected=None, missing=[]
+                trip=Trip.model_validate(seed or {}).model_dump(),
+                results=[],
+                selected=None,
+                missing=[],
             )
         session = (
             await self.memory.prepare(
