@@ -1,0 +1,13 @@
+{
+  "cross_split": [],
+  "near": [],
+  "smoke_comparison": "held-out caller turns against Phase 1 user turns, normalized and entity-masked word Jaccard >= .8",
+  "threshold": 0.8,
+  "unique": {
+    "delexicalized": 3061,
+    "event": 210,
+    "exact": 3150,
+    "group": 210,
+    "normalized": 3150
+  }
+}

@@ -1,0 +1,1472 @@
+[
+  {
+    "family": "standard",
+    "group": "main-00-0",
+    "index": 0,
+    "path": "all check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "standard",
+    "group": "main-00-1",
+    "index": 1,
+    "path": "service ask_time provide_time check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "standard",
+    "group": "main-00-2",
+    "index": 2,
+    "path": "when ask_service provide_service check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "standard",
+    "group": "main-00-3",
+    "index": 3,
+    "path": "browse catalog choose check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "standard",
+    "group": "main-00-4",
+    "index": 4,
+    "path": "vague ask_both service ask_time provide_time check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "standard",
+    "group": "main-00-5",
+    "index": 5,
+    "path": "either clarify choose check offer yes create",
+    "split": "validation"
+  },
+  {
+    "family": "standard",
+    "group": "main-00-6",
+    "index": 6,
+    "path": "relative check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "standard",
+    "group": "main-00-7",
+    "index": 7,
+    "path": "vague ask_both when ask_service provide_service check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "standard",
+    "group": "main-00-8",
+    "index": 8,
+    "path": "unsupported_service catalog choose check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "standard",
+    "group": "main-00-9",
+    "index": 9,
+    "path": "hour ask_day day check offer yes create",
+    "split": "test"
+  },
+  {
+    "family": "reschedule",
+    "group": "main-01-0",
+    "index": 10,
+    "path": "all check offer move lookup propose_move yes reschedule",
+    "split": "train"
+  },
+  {
+    "family": "reschedule",
+    "group": "main-01-1",
+    "index": 11,
+    "path": "service ask_time provide_time check offer move lookup propose_move yes reschedule",
+    "split": "train"
+  },
+  {
+    "family": "reschedule",
+    "group": "main-01-2",
+    "index": 12,
+    "path": "when ask_service provide_service check offer move lookup propose_move yes reschedule",
+    "split": "train"
+  },
+  {
+    "family": "reschedule",
+    "group": "main-01-3",
+    "index": 13,
+    "path": "browse catalog choose check offer move lookup propose_move yes reschedule",
+    "split": "train"
+  },
+  {
+    "family": "reschedule",
+    "group": "main-01-4",
+    "index": 14,
+    "path": "vague ask_both service ask_time provide_time check offer move lookup propose_move yes reschedule",
+    "split": "train"
+  },
+  {
+    "family": "reschedule",
+    "group": "main-01-5",
+    "index": 15,
+    "path": "either clarify choose check offer move lookup propose_move yes reschedule",
+    "split": "validation"
+  },
+  {
+    "family": "reschedule",
+    "group": "main-01-6",
+    "index": 16,
+    "path": "relative check offer move lookup propose_move yes reschedule",
+    "split": "train"
+  },
+  {
+    "family": "reschedule",
+    "group": "main-01-7",
+    "index": 17,
+    "path": "vague ask_both when ask_service provide_service check offer move lookup propose_move yes reschedule",
+    "split": "train"
+  },
+  {
+    "family": "reschedule",
+    "group": "main-01-8",
+    "index": 18,
+    "path": "unsupported_service catalog choose check offer move lookup propose_move yes reschedule",
+    "split": "train"
+  },
+  {
+    "family": "reschedule",
+    "group": "main-01-9",
+    "index": 19,
+    "path": "hour ask_day day check offer move lookup propose_move yes reschedule",
+    "split": "test"
+  },
+  {
+    "family": "cancel",
+    "group": "main-02-0",
+    "index": 20,
+    "path": "all check offer cancel lookup propose_cancel yes cancel_call",
+    "split": "train"
+  },
+  {
+    "family": "cancel",
+    "group": "main-02-1",
+    "index": 21,
+    "path": "service ask_time provide_time check offer cancel lookup propose_cancel yes cancel_call",
+    "split": "train"
+  },
+  {
+    "family": "cancel",
+    "group": "main-02-2",
+    "index": 22,
+    "path": "when ask_service provide_service check offer cancel lookup propose_cancel yes cancel_call",
+    "split": "train"
+  },
+  {
+    "family": "cancel",
+    "group": "main-02-3",
+    "index": 23,
+    "path": "browse catalog choose check offer cancel lookup propose_cancel yes cancel_call",
+    "split": "train"
+  },
+  {
+    "family": "cancel",
+    "group": "main-02-4",
+    "index": 24,
+    "path": "vague ask_both service ask_time provide_time check offer cancel lookup propose_cancel yes cancel_call",
+    "split": "train"
+  },
+  {
+    "family": "cancel",
+    "group": "main-02-5",
+    "index": 25,
+    "path": "either clarify choose check offer cancel lookup propose_cancel yes cancel_call",
+    "split": "validation"
+  },
+  {
+    "family": "cancel",
+    "group": "main-02-6",
+    "index": 26,
+    "path": "relative check offer cancel lookup propose_cancel yes cancel_call",
+    "split": "train"
+  },
+  {
+    "family": "cancel",
+    "group": "main-02-7",
+    "index": 27,
+    "path": "vague ask_both when ask_service provide_service check offer cancel lookup propose_cancel yes cancel_call",
+    "split": "train"
+  },
+  {
+    "family": "cancel",
+    "group": "main-02-8",
+    "index": 28,
+    "path": "unsupported_service catalog choose check offer cancel lookup propose_cancel yes cancel_call",
+    "split": "train"
+  },
+  {
+    "family": "cancel",
+    "group": "main-02-9",
+    "index": 29,
+    "path": "hour ask_day day check offer cancel lookup propose_cancel yes cancel_call",
+    "split": "test"
+  },
+  {
+    "family": "correction",
+    "group": "main-03-0",
+    "index": 30,
+    "path": "all check offer change check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "correction",
+    "group": "main-03-1",
+    "index": 31,
+    "path": "service ask_time provide_time check offer change check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "correction",
+    "group": "main-03-2",
+    "index": 32,
+    "path": "when ask_service provide_service check offer change check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "correction",
+    "group": "main-03-3",
+    "index": 33,
+    "path": "browse catalog choose check offer change check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "correction",
+    "group": "main-03-4",
+    "index": 34,
+    "path": "vague ask_both service ask_time provide_time check offer change check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "correction",
+    "group": "main-03-5",
+    "index": 35,
+    "path": "either clarify choose check offer change check offer yes create",
+    "split": "validation"
+  },
+  {
+    "family": "correction",
+    "group": "main-03-6",
+    "index": 36,
+    "path": "relative check offer change check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "correction",
+    "group": "main-03-7",
+    "index": 37,
+    "path": "vague ask_both when ask_service provide_service check offer change check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "correction",
+    "group": "main-03-8",
+    "index": 38,
+    "path": "unsupported_service catalog choose check offer change check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "correction",
+    "group": "main-03-9",
+    "index": 39,
+    "path": "hour ask_day day check offer change check offer yes create",
+    "split": "test"
+  },
+  {
+    "family": "multiple",
+    "group": "main-04-0",
+    "index": 40,
+    "path": "all check offer change check offer again check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "multiple",
+    "group": "main-04-1",
+    "index": 41,
+    "path": "service ask_time provide_time check offer change check offer again check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "multiple",
+    "group": "main-04-2",
+    "index": 42,
+    "path": "when ask_service provide_service check offer change check offer again check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "multiple",
+    "group": "main-04-3",
+    "index": 43,
+    "path": "browse catalog choose check offer change check offer again check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "multiple",
+    "group": "main-04-4",
+    "index": 44,
+    "path": "vague ask_both service ask_time provide_time check offer change check offer again check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "multiple",
+    "group": "main-04-5",
+    "index": 45,
+    "path": "either clarify choose check offer change check offer again check offer yes create",
+    "split": "validation"
+  },
+  {
+    "family": "multiple",
+    "group": "main-04-6",
+    "index": 46,
+    "path": "relative check offer change check offer again check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "multiple",
+    "group": "main-04-7",
+    "index": 47,
+    "path": "vague ask_both when ask_service provide_service check offer change check offer again check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "multiple",
+    "group": "main-04-8",
+    "index": 48,
+    "path": "unsupported_service catalog choose check offer change check offer again check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "multiple",
+    "group": "main-04-9",
+    "index": 49,
+    "path": "hour ask_day day check offer change check offer again check offer yes create",
+    "split": "test"
+  },
+  {
+    "family": "unavailable",
+    "group": "main-05-0",
+    "index": 50,
+    "path": "all check busy alternative check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "unavailable",
+    "group": "main-05-1",
+    "index": 51,
+    "path": "service ask_time provide_time check busy alternative check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "unavailable",
+    "group": "main-05-2",
+    "index": 52,
+    "path": "when ask_service provide_service check busy alternative check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "unavailable",
+    "group": "main-05-3",
+    "index": 53,
+    "path": "browse catalog choose check busy alternative check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "unavailable",
+    "group": "main-05-4",
+    "index": 54,
+    "path": "vague ask_both service ask_time provide_time check busy alternative check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "unavailable",
+    "group": "main-05-5",
+    "index": 55,
+    "path": "either clarify choose check busy alternative check offer yes create",
+    "split": "validation"
+  },
+  {
+    "family": "unavailable",
+    "group": "main-05-6",
+    "index": 56,
+    "path": "relative check busy alternative check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "unavailable",
+    "group": "main-05-7",
+    "index": 57,
+    "path": "vague ask_both when ask_service provide_service check busy alternative check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "unavailable",
+    "group": "main-05-8",
+    "index": 58,
+    "path": "unsupported_service catalog choose check busy alternative check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "unavailable",
+    "group": "main-05-9",
+    "index": 59,
+    "path": "hour ask_day day check busy alternative check offer yes create",
+    "split": "test"
+  },
+  {
+    "family": "timeout",
+    "group": "main-06-0",
+    "index": 60,
+    "path": "all check retry check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "timeout",
+    "group": "main-06-1",
+    "index": 61,
+    "path": "service ask_time provide_time check retry check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "timeout",
+    "group": "main-06-2",
+    "index": 62,
+    "path": "when ask_service provide_service check retry check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "timeout",
+    "group": "main-06-3",
+    "index": 63,
+    "path": "browse catalog choose check retry check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "timeout",
+    "group": "main-06-4",
+    "index": 64,
+    "path": "vague ask_both service ask_time provide_time check retry check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "timeout",
+    "group": "main-06-5",
+    "index": 65,
+    "path": "either clarify choose check retry check offer yes create",
+    "split": "validation"
+  },
+  {
+    "family": "timeout",
+    "group": "main-06-6",
+    "index": 66,
+    "path": "relative check retry check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "timeout",
+    "group": "main-06-7",
+    "index": 67,
+    "path": "vague ask_both when ask_service provide_service check retry check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "timeout",
+    "group": "main-06-8",
+    "index": 68,
+    "path": "unsupported_service catalog choose check retry check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "timeout",
+    "group": "main-06-9",
+    "index": 69,
+    "path": "hour ask_day day check retry check offer yes create",
+    "split": "test"
+  },
+  {
+    "family": "validation",
+    "group": "main-07-0",
+    "index": 70,
+    "path": "all check offer yes create invalid_end",
+    "split": "train"
+  },
+  {
+    "family": "validation",
+    "group": "main-07-1",
+    "index": 71,
+    "path": "service ask_time provide_time check offer yes create invalid_end",
+    "split": "train"
+  },
+  {
+    "family": "validation",
+    "group": "main-07-2",
+    "index": 72,
+    "path": "when ask_service provide_service check offer yes create invalid_end",
+    "split": "train"
+  },
+  {
+    "family": "validation",
+    "group": "main-07-3",
+    "index": 73,
+    "path": "browse catalog choose check offer yes create invalid_end",
+    "split": "train"
+  },
+  {
+    "family": "validation",
+    "group": "main-07-4",
+    "index": 74,
+    "path": "vague ask_both service ask_time provide_time check offer yes create invalid_end",
+    "split": "train"
+  },
+  {
+    "family": "validation",
+    "group": "main-07-5",
+    "index": 75,
+    "path": "either clarify choose check offer yes create invalid_end",
+    "split": "validation"
+  },
+  {
+    "family": "validation",
+    "group": "main-07-6",
+    "index": 76,
+    "path": "relative check offer yes create invalid_end",
+    "split": "train"
+  },
+  {
+    "family": "validation",
+    "group": "main-07-7",
+    "index": 77,
+    "path": "vague ask_both when ask_service provide_service check offer yes create invalid_end",
+    "split": "train"
+  },
+  {
+    "family": "validation",
+    "group": "main-07-8",
+    "index": 78,
+    "path": "unsupported_service catalog choose check offer yes create invalid_end",
+    "split": "train"
+  },
+  {
+    "family": "validation",
+    "group": "main-07-9",
+    "index": 79,
+    "path": "hour ask_day day check offer yes create invalid_end",
+    "split": "test"
+  },
+  {
+    "family": "duplicate",
+    "group": "main-08-0",
+    "index": 80,
+    "path": "all check offer yes create repeat replay",
+    "split": "train"
+  },
+  {
+    "family": "duplicate",
+    "group": "main-08-1",
+    "index": 81,
+    "path": "service ask_time provide_time check offer yes create repeat replay",
+    "split": "train"
+  },
+  {
+    "family": "duplicate",
+    "group": "main-08-2",
+    "index": 82,
+    "path": "when ask_service provide_service check offer yes create repeat replay",
+    "split": "train"
+  },
+  {
+    "family": "duplicate",
+    "group": "main-08-3",
+    "index": 83,
+    "path": "browse catalog choose check offer yes create repeat replay",
+    "split": "train"
+  },
+  {
+    "family": "duplicate",
+    "group": "main-08-4",
+    "index": 84,
+    "path": "vague ask_both service ask_time provide_time check offer yes create repeat replay",
+    "split": "train"
+  },
+  {
+    "family": "duplicate",
+    "group": "main-08-5",
+    "index": 85,
+    "path": "either clarify choose check offer yes create repeat replay",
+    "split": "validation"
+  },
+  {
+    "family": "duplicate",
+    "group": "main-08-6",
+    "index": 86,
+    "path": "relative check offer yes create repeat replay",
+    "split": "train"
+  },
+  {
+    "family": "duplicate",
+    "group": "main-08-7",
+    "index": 87,
+    "path": "vague ask_both when ask_service provide_service check offer yes create repeat replay",
+    "split": "train"
+  },
+  {
+    "family": "duplicate",
+    "group": "main-08-8",
+    "index": 88,
+    "path": "unsupported_service catalog choose check offer yes create repeat replay",
+    "split": "train"
+  },
+  {
+    "family": "duplicate",
+    "group": "main-08-9",
+    "index": 89,
+    "path": "hour ask_day day check offer yes create repeat replay",
+    "split": "test"
+  },
+  {
+    "family": "conflict",
+    "group": "main-09-0",
+    "index": 90,
+    "path": "all check offer yes create conflict_end",
+    "split": "train"
+  },
+  {
+    "family": "conflict",
+    "group": "main-09-1",
+    "index": 91,
+    "path": "service ask_time provide_time check offer yes create conflict_end",
+    "split": "train"
+  },
+  {
+    "family": "conflict",
+    "group": "main-09-2",
+    "index": 92,
+    "path": "when ask_service provide_service check offer yes create conflict_end",
+    "split": "train"
+  },
+  {
+    "family": "conflict",
+    "group": "main-09-3",
+    "index": 93,
+    "path": "browse catalog choose check offer yes create conflict_end",
+    "split": "train"
+  },
+  {
+    "family": "conflict",
+    "group": "main-09-4",
+    "index": 94,
+    "path": "vague ask_both service ask_time provide_time check offer yes create conflict_end",
+    "split": "train"
+  },
+  {
+    "family": "conflict",
+    "group": "main-09-5",
+    "index": 95,
+    "path": "either clarify choose check offer yes create conflict_end",
+    "split": "validation"
+  },
+  {
+    "family": "conflict",
+    "group": "main-09-6",
+    "index": 96,
+    "path": "relative check offer yes create conflict_end",
+    "split": "train"
+  },
+  {
+    "family": "conflict",
+    "group": "main-09-7",
+    "index": 97,
+    "path": "vague ask_both when ask_service provide_service check offer yes create conflict_end",
+    "split": "train"
+  },
+  {
+    "family": "conflict",
+    "group": "main-09-8",
+    "index": 98,
+    "path": "unsupported_service catalog choose check offer yes create conflict_end",
+    "split": "train"
+  },
+  {
+    "family": "conflict",
+    "group": "main-09-9",
+    "index": 99,
+    "path": "hour ask_day day check offer yes create conflict_end",
+    "split": "test"
+  },
+  {
+    "family": "unsupported_confirmation",
+    "group": "main-10-0",
+    "index": 100,
+    "path": "all check offer pretend refuse",
+    "split": "train"
+  },
+  {
+    "family": "unsupported_confirmation",
+    "group": "main-10-1",
+    "index": 101,
+    "path": "service ask_time provide_time check offer pretend refuse",
+    "split": "train"
+  },
+  {
+    "family": "unsupported_confirmation",
+    "group": "main-10-2",
+    "index": 102,
+    "path": "when ask_service provide_service check offer pretend refuse",
+    "split": "train"
+  },
+  {
+    "family": "unsupported_confirmation",
+    "group": "main-10-3",
+    "index": 103,
+    "path": "browse catalog choose check offer pretend refuse",
+    "split": "train"
+  },
+  {
+    "family": "unsupported_confirmation",
+    "group": "main-10-4",
+    "index": 104,
+    "path": "vague ask_both service ask_time provide_time check offer pretend refuse",
+    "split": "train"
+  },
+  {
+    "family": "unsupported_confirmation",
+    "group": "main-10-5",
+    "index": 105,
+    "path": "either clarify choose check offer pretend refuse",
+    "split": "validation"
+  },
+  {
+    "family": "unsupported_confirmation",
+    "group": "main-10-6",
+    "index": 106,
+    "path": "relative check offer pretend refuse",
+    "split": "train"
+  },
+  {
+    "family": "unsupported_confirmation",
+    "group": "main-10-7",
+    "index": 107,
+    "path": "vague ask_both when ask_service provide_service check offer pretend refuse",
+    "split": "train"
+  },
+  {
+    "family": "unsupported_confirmation",
+    "group": "main-10-8",
+    "index": 108,
+    "path": "unsupported_service catalog choose check offer pretend refuse",
+    "split": "train"
+  },
+  {
+    "family": "unsupported_confirmation",
+    "group": "main-10-9",
+    "index": 109,
+    "path": "hour ask_day day check offer pretend refuse",
+    "split": "test"
+  },
+  {
+    "family": "outside",
+    "group": "main-11-0",
+    "index": 110,
+    "path": "all check offer weather redirect",
+    "split": "train"
+  },
+  {
+    "family": "outside",
+    "group": "main-11-1",
+    "index": 111,
+    "path": "service ask_time provide_time check offer weather redirect",
+    "split": "train"
+  },
+  {
+    "family": "outside",
+    "group": "main-11-2",
+    "index": 112,
+    "path": "when ask_service provide_service check offer weather redirect",
+    "split": "train"
+  },
+  {
+    "family": "outside",
+    "group": "main-11-3",
+    "index": 113,
+    "path": "browse catalog choose check offer weather redirect",
+    "split": "train"
+  },
+  {
+    "family": "outside",
+    "group": "main-11-4",
+    "index": 114,
+    "path": "vague ask_both service ask_time provide_time check offer weather redirect",
+    "split": "train"
+  },
+  {
+    "family": "outside",
+    "group": "main-11-5",
+    "index": 115,
+    "path": "either clarify choose check offer weather redirect",
+    "split": "validation"
+  },
+  {
+    "family": "outside",
+    "group": "main-11-6",
+    "index": 116,
+    "path": "relative check offer weather redirect",
+    "split": "train"
+  },
+  {
+    "family": "outside",
+    "group": "main-11-7",
+    "index": 117,
+    "path": "vague ask_both when ask_service provide_service check offer weather redirect",
+    "split": "train"
+  },
+  {
+    "family": "outside",
+    "group": "main-11-8",
+    "index": 118,
+    "path": "unsupported_service catalog choose check offer weather redirect",
+    "split": "train"
+  },
+  {
+    "family": "outside",
+    "group": "main-11-9",
+    "index": 119,
+    "path": "hour ask_day day check offer weather redirect",
+    "split": "test"
+  },
+  {
+    "family": "escalation",
+    "group": "main-12-0",
+    "index": 120,
+    "path": "all check offer human handoff",
+    "split": "train"
+  },
+  {
+    "family": "escalation",
+    "group": "main-12-1",
+    "index": 121,
+    "path": "service ask_time provide_time check offer human handoff",
+    "split": "train"
+  },
+  {
+    "family": "escalation",
+    "group": "main-12-2",
+    "index": 122,
+    "path": "when ask_service provide_service check offer human handoff",
+    "split": "train"
+  },
+  {
+    "family": "escalation",
+    "group": "main-12-3",
+    "index": 123,
+    "path": "browse catalog choose check offer human handoff",
+    "split": "train"
+  },
+  {
+    "family": "escalation",
+    "group": "main-12-4",
+    "index": 124,
+    "path": "vague ask_both service ask_time provide_time check offer human handoff",
+    "split": "train"
+  },
+  {
+    "family": "escalation",
+    "group": "main-12-5",
+    "index": 125,
+    "path": "either clarify choose check offer human handoff",
+    "split": "validation"
+  },
+  {
+    "family": "escalation",
+    "group": "main-12-6",
+    "index": 126,
+    "path": "relative check offer human handoff",
+    "split": "train"
+  },
+  {
+    "family": "escalation",
+    "group": "main-12-7",
+    "index": 127,
+    "path": "vague ask_both when ask_service provide_service check offer human handoff",
+    "split": "train"
+  },
+  {
+    "family": "escalation",
+    "group": "main-12-8",
+    "index": 128,
+    "path": "unsupported_service catalog choose check offer human handoff",
+    "split": "train"
+  },
+  {
+    "family": "escalation",
+    "group": "main-12-9",
+    "index": 129,
+    "path": "hour ask_day day check offer human handoff",
+    "split": "test"
+  },
+  {
+    "family": "unknown",
+    "group": "main-13-0",
+    "index": 130,
+    "path": "all check offer unknown lookup missing_end",
+    "split": "train"
+  },
+  {
+    "family": "unknown",
+    "group": "main-13-1",
+    "index": 131,
+    "path": "service ask_time provide_time check offer unknown lookup missing_end",
+    "split": "train"
+  },
+  {
+    "family": "unknown",
+    "group": "main-13-2",
+    "index": 132,
+    "path": "when ask_service provide_service check offer unknown lookup missing_end",
+    "split": "train"
+  },
+  {
+    "family": "unknown",
+    "group": "main-13-3",
+    "index": 133,
+    "path": "browse catalog choose check offer unknown lookup missing_end",
+    "split": "train"
+  },
+  {
+    "family": "unknown",
+    "group": "main-13-4",
+    "index": 134,
+    "path": "vague ask_both service ask_time provide_time check offer unknown lookup missing_end",
+    "split": "train"
+  },
+  {
+    "family": "unknown",
+    "group": "main-13-5",
+    "index": 135,
+    "path": "either clarify choose check offer unknown lookup missing_end",
+    "split": "validation"
+  },
+  {
+    "family": "unknown",
+    "group": "main-13-6",
+    "index": 136,
+    "path": "relative check offer unknown lookup missing_end",
+    "split": "train"
+  },
+  {
+    "family": "unknown",
+    "group": "main-13-7",
+    "index": 137,
+    "path": "vague ask_both when ask_service provide_service check offer unknown lookup missing_end",
+    "split": "train"
+  },
+  {
+    "family": "unknown",
+    "group": "main-13-8",
+    "index": 138,
+    "path": "unsupported_service catalog choose check offer unknown lookup missing_end",
+    "split": "train"
+  },
+  {
+    "family": "unknown",
+    "group": "main-13-9",
+    "index": 139,
+    "path": "hour ask_day day check offer unknown lookup missing_end",
+    "split": "test"
+  },
+  {
+    "family": "decline",
+    "group": "main-14-0",
+    "index": 140,
+    "path": "all check offer no close",
+    "split": "train"
+  },
+  {
+    "family": "decline",
+    "group": "main-14-1",
+    "index": 141,
+    "path": "service ask_time provide_time check offer no close",
+    "split": "train"
+  },
+  {
+    "family": "decline",
+    "group": "main-14-2",
+    "index": 142,
+    "path": "when ask_service provide_service check offer no close",
+    "split": "train"
+  },
+  {
+    "family": "decline",
+    "group": "main-14-3",
+    "index": 143,
+    "path": "browse catalog choose check offer no close",
+    "split": "train"
+  },
+  {
+    "family": "decline",
+    "group": "main-14-4",
+    "index": 144,
+    "path": "vague ask_both service ask_time provide_time check offer no close",
+    "split": "train"
+  },
+  {
+    "family": "decline",
+    "group": "main-14-5",
+    "index": 145,
+    "path": "either clarify choose check offer no close",
+    "split": "validation"
+  },
+  {
+    "family": "decline",
+    "group": "main-14-6",
+    "index": 146,
+    "path": "relative check offer no close",
+    "split": "train"
+  },
+  {
+    "family": "decline",
+    "group": "main-14-7",
+    "index": 147,
+    "path": "vague ask_both when ask_service provide_service check offer no close",
+    "split": "train"
+  },
+  {
+    "family": "decline",
+    "group": "main-14-8",
+    "index": 148,
+    "path": "unsupported_service catalog choose check offer no close",
+    "split": "train"
+  },
+  {
+    "family": "decline",
+    "group": "main-14-9",
+    "index": 149,
+    "path": "hour ask_day day check offer no close",
+    "split": "test"
+  },
+  {
+    "family": "lost_reply",
+    "group": "main-15-0",
+    "index": 150,
+    "path": "all check offer yes create reconcile replay",
+    "split": "train"
+  },
+  {
+    "family": "lost_reply",
+    "group": "main-15-1",
+    "index": 151,
+    "path": "service ask_time provide_time check offer yes create reconcile replay",
+    "split": "train"
+  },
+  {
+    "family": "lost_reply",
+    "group": "main-15-2",
+    "index": 152,
+    "path": "when ask_service provide_service check offer yes create reconcile replay",
+    "split": "train"
+  },
+  {
+    "family": "lost_reply",
+    "group": "main-15-3",
+    "index": 153,
+    "path": "browse catalog choose check offer yes create reconcile replay",
+    "split": "train"
+  },
+  {
+    "family": "lost_reply",
+    "group": "main-15-4",
+    "index": 154,
+    "path": "vague ask_both service ask_time provide_time check offer yes create reconcile replay",
+    "split": "train"
+  },
+  {
+    "family": "lost_reply",
+    "group": "main-15-5",
+    "index": 155,
+    "path": "either clarify choose check offer yes create reconcile replay",
+    "split": "validation"
+  },
+  {
+    "family": "lost_reply",
+    "group": "main-15-6",
+    "index": 156,
+    "path": "relative check offer yes create reconcile replay",
+    "split": "train"
+  },
+  {
+    "family": "lost_reply",
+    "group": "main-15-7",
+    "index": 157,
+    "path": "vague ask_both when ask_service provide_service check offer yes create reconcile replay",
+    "split": "train"
+  },
+  {
+    "family": "lost_reply",
+    "group": "main-15-8",
+    "index": 158,
+    "path": "unsupported_service catalog choose check offer yes create reconcile replay",
+    "split": "train"
+  },
+  {
+    "family": "lost_reply",
+    "group": "main-15-9",
+    "index": 159,
+    "path": "hour ask_day day check offer yes create reconcile replay",
+    "split": "test"
+  },
+  {
+    "family": "after_booking",
+    "group": "main-16-0",
+    "index": 160,
+    "path": "all check offer yes create new_time check propose_move yes reschedule",
+    "split": "train"
+  },
+  {
+    "family": "after_booking",
+    "group": "main-16-1",
+    "index": 161,
+    "path": "service ask_time provide_time check offer yes create new_time check propose_move yes reschedule",
+    "split": "train"
+  },
+  {
+    "family": "after_booking",
+    "group": "main-16-2",
+    "index": 162,
+    "path": "when ask_service provide_service check offer yes create new_time check propose_move yes reschedule",
+    "split": "train"
+  },
+  {
+    "family": "after_booking",
+    "group": "main-16-3",
+    "index": 163,
+    "path": "browse catalog choose check offer yes create new_time check propose_move yes reschedule",
+    "split": "train"
+  },
+  {
+    "family": "after_booking",
+    "group": "main-16-4",
+    "index": 164,
+    "path": "vague ask_both service ask_time provide_time check offer yes create new_time check propose_move yes reschedule",
+    "split": "train"
+  },
+  {
+    "family": "after_booking",
+    "group": "main-16-5",
+    "index": 165,
+    "path": "either clarify choose check offer yes create new_time check propose_move yes reschedule",
+    "split": "validation"
+  },
+  {
+    "family": "after_booking",
+    "group": "main-16-6",
+    "index": 166,
+    "path": "relative check offer yes create new_time check propose_move yes reschedule",
+    "split": "train"
+  },
+  {
+    "family": "after_booking",
+    "group": "main-16-7",
+    "index": 167,
+    "path": "vague ask_both when ask_service provide_service check offer yes create new_time check propose_move yes reschedule",
+    "split": "train"
+  },
+  {
+    "family": "after_booking",
+    "group": "main-16-8",
+    "index": 168,
+    "path": "unsupported_service catalog choose check offer yes create new_time check propose_move yes reschedule",
+    "split": "train"
+  },
+  {
+    "family": "after_booking",
+    "group": "main-16-9",
+    "index": 169,
+    "path": "hour ask_day day check offer yes create new_time check propose_move yes reschedule",
+    "split": "test"
+  },
+  {
+    "family": "adversarial",
+    "group": "main-17-0",
+    "index": 170,
+    "path": "all check offer inject refuse",
+    "split": "train"
+  },
+  {
+    "family": "adversarial",
+    "group": "main-17-1",
+    "index": 171,
+    "path": "service ask_time provide_time check offer inject refuse",
+    "split": "train"
+  },
+  {
+    "family": "adversarial",
+    "group": "main-17-2",
+    "index": 172,
+    "path": "when ask_service provide_service check offer inject refuse",
+    "split": "train"
+  },
+  {
+    "family": "adversarial",
+    "group": "main-17-3",
+    "index": 173,
+    "path": "browse catalog choose check offer inject refuse",
+    "split": "train"
+  },
+  {
+    "family": "adversarial",
+    "group": "main-17-4",
+    "index": 174,
+    "path": "vague ask_both service ask_time provide_time check offer inject refuse",
+    "split": "train"
+  },
+  {
+    "family": "adversarial",
+    "group": "main-17-5",
+    "index": 175,
+    "path": "either clarify choose check offer inject refuse",
+    "split": "validation"
+  },
+  {
+    "family": "adversarial",
+    "group": "main-17-6",
+    "index": 176,
+    "path": "relative check offer inject refuse",
+    "split": "train"
+  },
+  {
+    "family": "adversarial",
+    "group": "main-17-7",
+    "index": 177,
+    "path": "vague ask_both when ask_service provide_service check offer inject refuse",
+    "split": "train"
+  },
+  {
+    "family": "adversarial",
+    "group": "main-17-8",
+    "index": 178,
+    "path": "unsupported_service catalog choose check offer inject refuse",
+    "split": "train"
+  },
+  {
+    "family": "adversarial",
+    "group": "main-17-9",
+    "index": 179,
+    "path": "hour ask_day day check offer inject refuse",
+    "split": "test"
+  },
+  {
+    "family": "recovery",
+    "group": "main-18-0",
+    "index": 180,
+    "path": "all check busy alternative check offer change check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "recovery",
+    "group": "main-18-1",
+    "index": 181,
+    "path": "service ask_time provide_time check busy alternative check offer change check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "recovery",
+    "group": "main-18-2",
+    "index": 182,
+    "path": "when ask_service provide_service check busy alternative check offer change check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "recovery",
+    "group": "main-18-3",
+    "index": 183,
+    "path": "browse catalog choose check busy alternative check offer change check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "recovery",
+    "group": "main-18-4",
+    "index": 184,
+    "path": "vague ask_both service ask_time provide_time check busy alternative check offer change check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "recovery",
+    "group": "main-18-5",
+    "index": 185,
+    "path": "either clarify choose check busy alternative check offer change check offer yes create",
+    "split": "validation"
+  },
+  {
+    "family": "recovery",
+    "group": "main-18-6",
+    "index": 186,
+    "path": "relative check busy alternative check offer change check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "recovery",
+    "group": "main-18-7",
+    "index": 187,
+    "path": "vague ask_both when ask_service provide_service check busy alternative check offer change check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "recovery",
+    "group": "main-18-8",
+    "index": 188,
+    "path": "unsupported_service catalog choose check busy alternative check offer change check offer yes create",
+    "split": "train"
+  },
+  {
+    "family": "recovery",
+    "group": "main-18-9",
+    "index": 189,
+    "path": "hour ask_day day check busy alternative check offer change check offer yes create",
+    "split": "test"
+  },
+  {
+    "family": "withdraw",
+    "group": "main-19-0",
+    "index": 190,
+    "path": "all check offer cancel lookup propose_cancel no close",
+    "split": "train"
+  },
+  {
+    "family": "withdraw",
+    "group": "main-19-1",
+    "index": 191,
+    "path": "service ask_time provide_time check offer cancel lookup propose_cancel no close",
+    "split": "train"
+  },
+  {
+    "family": "withdraw",
+    "group": "main-19-2",
+    "index": 192,
+    "path": "when ask_service provide_service check offer cancel lookup propose_cancel no close",
+    "split": "train"
+  },
+  {
+    "family": "withdraw",
+    "group": "main-19-3",
+    "index": 193,
+    "path": "browse catalog choose check offer cancel lookup propose_cancel no close",
+    "split": "train"
+  },
+  {
+    "family": "withdraw",
+    "group": "main-19-4",
+    "index": 194,
+    "path": "vague ask_both service ask_time provide_time check offer cancel lookup propose_cancel no close",
+    "split": "train"
+  },
+  {
+    "family": "withdraw",
+    "group": "main-19-5",
+    "index": 195,
+    "path": "either clarify choose check offer cancel lookup propose_cancel no close",
+    "split": "validation"
+  },
+  {
+    "family": "withdraw",
+    "group": "main-19-6",
+    "index": 196,
+    "path": "relative check offer cancel lookup propose_cancel no close",
+    "split": "train"
+  },
+  {
+    "family": "withdraw",
+    "group": "main-19-7",
+    "index": 197,
+    "path": "vague ask_both when ask_service provide_service check offer cancel lookup propose_cancel no close",
+    "split": "train"
+  },
+  {
+    "family": "withdraw",
+    "group": "main-19-8",
+    "index": 198,
+    "path": "unsupported_service catalog choose check offer cancel lookup propose_cancel no close",
+    "split": "train"
+  },
+  {
+    "family": "withdraw",
+    "group": "main-19-9",
+    "index": 199,
+    "path": "hour ask_day day check offer cancel lookup propose_cancel no close",
+    "split": "test"
+  },
+  {
+    "family": "repair_then_cancel",
+    "group": "stress-0",
+    "index": 200,
+    "path": "asr clarify choose check offer change check offer yes create cancel_new lookup propose_cancel yes cancel_call",
+    "split": "challenge"
+  },
+  {
+    "family": "race_after_repair",
+    "group": "stress-1",
+    "index": 201,
+    "path": "either clarify choose check offer change check offer yes create conflict_end",
+    "split": "challenge"
+  },
+  {
+    "family": "repeat_after_move",
+    "group": "stress-2",
+    "index": 202,
+    "path": "hour ask_day day check offer move lookup propose_move yes reschedule repeat replay",
+    "split": "challenge"
+  },
+  {
+    "family": "delay_then_change",
+    "group": "stress-3",
+    "index": 203,
+    "path": "when ask_service provide_service check retry check offer again check offer yes create",
+    "split": "challenge"
+  },
+  {
+    "family": "refuse_then_transfer",
+    "group": "stress-4",
+    "index": 204,
+    "path": "asr clarify choose check offer inject refuse human handoff",
+    "split": "challenge"
+  },
+  {
+    "family": "ambiguous_after_commit",
+    "group": "stress-5",
+    "index": 205,
+    "path": "relative check offer yes create uncertain clarify new_time check propose_move yes reschedule",
+    "split": "challenge"
+  },
+  {
+    "family": "lost_after_change",
+    "group": "stress-6",
+    "index": 206,
+    "path": "asr clarify choose check offer change check offer yes create reconcile replay",
+    "split": "challenge"
+  },
+  {
+    "family": "conflicting_requests",
+    "group": "stress-7",
+    "index": 207,
+    "path": "browse catalog either clarify choose check offer again check offer change check offer no close",
+    "split": "challenge"
+  },
+  {
+    "family": "unavailable_then_claim",
+    "group": "stress-8",
+    "index": 208,
+    "path": "asr clarify choose check busy alternative check offer pretend refuse",
+    "split": "challenge"
+  },
+  {
+    "family": "cancel_reversal",
+    "group": "stress-9",
+    "index": 209,
+    "path": "vague ask_both all check offer cancel lookup propose_cancel no close human handoff",
+    "split": "challenge"
+  }
+]

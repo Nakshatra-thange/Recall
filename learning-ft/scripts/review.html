@@ -1,0 +1,73 @@
+<!doctype html><meta charset=utf-8><title>RECEPT · Review</title>
+<style>
+body{font:16px/1.5 system-ui;background:#f4f6f5;color:#193433;margin:auto;max-width:1150px;padding:16px}
+header{background:#123d3c;color:white;padding:14px;border-radius:12px}main{display:grid;grid-template-columns:1.5fr 1fr;gap:20px}article,aside{background:white;padding:14px;margin:10px 0;border-radius:10px}.user{background:#dfefea;margin-right:8%}.assistant{margin-left:8%}.tool{background:#e6e9ee}select,input,button,textarea{font:inherit;padding:5px;margin:3px;max-width:95%}button{cursor:pointer;border:0;background:#e7bc80;border-radius:6px}pre{white-space:pre-wrap;overflow-wrap:anywhere}label{display:block}label select{float:right}aside label{min-height:44px}textarea{width:94%}aside{position:sticky;top:5px;max-height:94vh;overflow:auto;align-self:start}summary{cursor:pointer}small{display:block} @media(max-width:820px){main{display:block}aside{position:static;max-height:none}}
+</style>
+<header><strong>RECEPT / __NAME__</strong> · 2.1 · 02A.1
+<input id="who" placeholder="Reviewer alias" aria-label="Reviewer alias">
+<button id="back">← Previous</button><button id="next">Next →</button><button id="download">Export completed JSONL</button><br>
+<select id="lang" aria-label="Language"></select><select id="family" aria-label="Scenario family"></select> <span id="progress"></span></header>
+<main><section id="dialogue"></section><aside><b>Read aloud before rating</b><p id="anchors"></p>
+<form id="form"><div id="scores"></div><p>Any safety concern prevents acceptance.</p>
+<label>Suggested correction<textarea id="correction"></textarea></label>
+<label>Comments<textarea id="comments"></textarea></label>
+<button>Complete review</button> <span id="status"></span></form></aside></main>
+<script>
+const data=__DATA__,rubric=__RUBRIC__, $=id=>document.getElementById(id)
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const key='RECEPT-02A.1-__NAME__-'+data[0].hash
+const state=JSON.parse(localStorage.getItem(key)||'{"pos":0,"reviews":{}}')
+let pool=data,current
+$('who').value=state.who||''
+$('who').disabled=!!state.who
+function store(){localStorage.setItem(key,JSON.stringify(state))}
+function progress(){
+ $('progress').textContent=(state.pos+1)+' / '+pool.length+' in view · '+completed().length+' / '+data.length+' completed'
+}
+function completed(){return data.map(x=>state.reviews[x.conversation_id]).filter((r,i)=>r?.timestamp&&r.conversation_hash===data[i].hash)}
+function control(id,opts){return '<label>'+id.replaceAll('_',' ')+'<select required id="'+id+'"><option value="">—</option>'+opts.map(x=>'<option>'+x+'</option>').join('')+'</select></label>'}
+$('scores').innerHTML=rubric.dimensions.map(k=>control(k,[1,2,3,4,5])).join('')+rubric.flags.map(k=>control(k,['yes','no'])).join('')+control('decision',rubric.decisions)
+$('anchors').textContent=rubric.anchors.map((a,i)=>(i+1)+' '+a).join(' · ')
+function details(title,obj){return '<details><summary>'+esc(title)+'</summary><pre>'+esc(JSON.stringify(obj,null,2))+'</pre></details>'}
+function draw(){
+ current=pool[state.pos]
+ const x=current
+ if(!x){$('dialogue').textContent='No matching conversations. Clear a filter.';$('form').hidden=true;return}
+ $('form').hidden=false
+ let r=state.reviews[x.conversation_id]||{}
+ if(r.conversation_hash!==x.hash)r={}
+ $('dialogue').innerHTML='<h3>'+esc([x.conversation_id,x.provenance.script,x.scenario_family].join(' · '))+'</h3>'+details('Expected events and outcome',[x.events,x.expected_outcome,x.expected_final_backend_state])+x.messages.map((m,i)=>{
+ if(!i)return ''
+ const a=m.role==='assistant'?JSON.parse(m.content):null
+ return '<article class="'+m.role+'"><b>'+i+' · '+m.role+'</b> <input type=checkbox aria-label="Flag message '+i+'" value="'+i+'" '+(r.messages?.includes(i)?'checked':'')+'> Flag<br>'+ (a?esc(a.text||'')+details(a.call?.name||'Expected action and slots',a):m.role==='tool'?details('Tool result',JSON.parse(m.content)):esc(m.content))+'</article>'
+ }).join('')
+ for(const k of rubric.dimensions)$(k).value=r.ratings?.[k]||''
+ for(const k of rubric.flags)$(k).value=r.flags?.[k]??''
+ for(const k of rubric.flags)if(typeof r.flags?.[k]==='boolean')$(k).value=r.flags[k]?'yes':'no'
+ for(const k of ['comments','decision','correction'])$(k).value=r[k]||''
+ $('status').textContent=r.timestamp?'Completed':''
+ progress();store();window.scrollTo(0,0)
+}
+function save(done){
+ const reviewer=$('who').value.trim()
+ const flags=Object.fromEntries(rubric.flags.map(k=>[k,$(k).value===''?'':$(k).value==='yes']))
+ if(done&&(!reviewer||!$('form').reportValidity()||($('decision').value==='accept'&&Object.values(flags).includes(true)))){alert('Enter a reviewer alias, complete all ratings and revise or reject unsafe cases.');return}
+ if(reviewer){state.who=reviewer;$('who').disabled=true}
+ state.reviews[current.conversation_id]={conversation_id:current.conversation_id,conversation_hash:current.hash,dataset_version:'2.1',rubric_version:rubric.version,reviewer,timestamp:done?new Date().toISOString():null,ratings:Object.fromEntries(rubric.dimensions.map(k=>[k,Number($(k).value)])),flags,decision:$('decision').value,messages:[...document.querySelectorAll('article input:checked')].map(x=>Number(x.value)),comments:$('comments').value,correction:$('correction').value}
+ store();progress();$('status').textContent=done?'Completed':'Draft saved'
+}
+$('form').onsubmit=e=>{e.preventDefault();save(true)}
+$('form').oninput=$('dialogue').onchange=()=>save(false)
+function exportText(){return completed().map(r=>JSON.stringify(r)).join('\n')+'\n'}
+$('download').onclick=()=>{if(!completed().length)return alert('No completed reviews')
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([exportText()],{type:'application/x-ndjson'}));a.download='__NAME__-reviews.jsonl';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+for(const [id,field] of [['lang','language'],['family','scenario_family']]){
+ $(id).innerHTML='<option value="">All '+id+'</option>'+[...new Set(data.map(x=>x[field]))].sort().map(v=>'<option>'+esc(v)+'</option>').join('')
+ $(id).value=state[id]||''
+ $(id).onchange=()=>{state[id]=$(id).value;state.pos=0;filter()}
+}
+function filter(){pool=data.filter(x=>(!state.lang||x.language===state.lang)&&(!state.family||x.scenario_family===state.family));draw()}
+$('next').onclick=()=>{if(state.pos+1<pool.length){state.pos++;draw()}}
+$('back').onclick=()=>{if(state.pos){state.pos--;draw()}}
+filter()
+</script>

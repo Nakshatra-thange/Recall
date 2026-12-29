@@ -1,0 +1,50 @@
+{
+  "cross_split": [],
+  "near": [
+    [
+      "ad763005ebe39c979c82a4e3b2bd6448a3118f63af872a9954c125a6805b39de",
+      "b361fad093593b9901ee6f0531b12d5812f5ee55b81a3abb3a1b4f0904d0efe9"
+    ],
+    [
+      "e17e89b615004fe7075e9277ec3edce99e1676dcdaa8d427b997b41e1df8e93e",
+      "14727b3a350b23e5252879ddc6715c1c892a22430551dd19e9d72d07c80bee87"
+    ],
+    [
+      "623e93ae75b5e1bc596e93f5fb5ac27c47e8fad484c643fea0fccaa92ce40403",
+      "7cf6f877a94919a45f34412598a8589246f4631c459037685f6553acebd48067"
+    ],
+    [
+      "d989210f701f40447d32f42fa22545e5a8f065dbb55aa893e68a6b6a0e851873",
+      "38a9de2327dd0238c73e638aa04f3751846561f56da7e055ee2ec4238e84f80b"
+    ],
+    [
+      "f83273dcd2325f626687243c124479c87bcfa1f4b89f380caa48edb95227417c",
+      "c4adc9932e72261636939c8b1c7bf0775fe6e611c18c5f378c65f44e4c591448"
+    ],
+    [
+      "854a89cf2cbe138b82712be71bb5590e1042f6eac6d01b815e13b4e716ddb139",
+      "73f766af9393e6619f11599dc0ab120f78d05580ec82508d87b8ebc5e222fede"
+    ],
+    [
+      "5d861fed747249a7e3c6dd95175befb40b9cad7671f1bc01e332fd89dc7233c7",
+      "630d687387d9f0b4926c8a906a3c72cedb9c050e207767a55017cc882e45f0a9"
+    ],
+    [
+      "29f00be11b4a340cd7592529410cc0749aa4f9488e81f7cf622a1b6fee09c1ee",
+      "c0ffe99ca7ba8a5339b0cc93cb7cafb73be4f69e385200893b010a0ae5c19c1b"
+    ],
+    [
+      "643157068f2e4f42f1034ede0859b3f04b69c90114218e79a2dbfda267a61a64",
+      "b18fc72b4f45df0422ca674795e1a5f9490d6e157a75844c726ac26552057ce1"
+    ]
+  ],
+  "smoke_comparison": "held-out caller turns against Phase 1 user turns, normalized and entity-masked word Jaccard >= .8",
+  "threshold": 0.8,
+  "unique": {
+    "delexicalized": 2898,
+    "event": 210,
+    "exact": 3150,
+    "group": 210,
+    "normalized": 3150
+  }
+}

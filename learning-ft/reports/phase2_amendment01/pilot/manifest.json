@@ -1,0 +1,14 @@
+{
+  "seed": 17,
+  "sha256": {
+    "processed_train.jsonl": "a842562ed44ce753d3db099ef2316cf18d75c486e92dab9344efcec1a5e26fa9",
+    "programs.json": "5e498e2e0800f110ee838c373b54c88e1ca34515658f8e827be58f63e1c927b0",
+    "schema.json": "2813c908c458b0cc2f31a5311c29e373e7e340f5a50fcc8fe39c19f0fba26911",
+    "splits/challenge.jsonl": "ab101539945fd8d3939ab0be6d86d70af56bc4b25d55aa99fbffdc5b807c3646",
+    "splits/test.jsonl": "c06422e1c2995d3ade9f6d03471d3d2d06723a8bbf1632bcbc8e645e4fe7947e",
+    "splits/train.jsonl": "aee06f389594d60e46088d7b798e1c005df4e4449bfd390bbeb651cc8f38a4e6",
+    "splits/validation.jsonl": "a76233421c14108df1e1fd1698969530cf642abb46f6b49c23d5e02124ddbb78"
+  },
+  "tokenizer": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "version": "2.1"
+}

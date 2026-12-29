@@ -1,0 +1,402 @@
+{
+  "concentrated": {
+    "averages": {
+      "family": 0.08333333333333333,
+      "group": 0.08333333333333333,
+      "language": {
+        "en": 0.08333333333333333,
+        "hi": 0.08333333333333333
+      },
+      "micro": 0.08333333333333333,
+      "parent": 0.08333333333333333
+    },
+    "group_macro": {
+      "cluster": "group",
+      "degenerate": false,
+      "estimand": "macro",
+      "estimate": 0.08333333333333333,
+      "interval": [
+        0.0,
+        0.20833333333333334
+      ],
+      "paired": true,
+      "repetitions": 10000,
+      "seed": 101,
+      "small_cluster_warning": true,
+      "units": 24
+    },
+    "group_micro": {
+      "cluster": "group",
+      "degenerate": false,
+      "estimand": "micro",
+      "estimate": 0.08333333333333333,
+      "interval": [
+        0.0,
+        0.20833333333333334
+      ],
+      "paired": true,
+      "repetitions": 10000,
+      "seed": 101,
+      "small_cluster_warning": true,
+      "units": 24
+    },
+    "parent_micro": {
+      "cluster": "parent",
+      "degenerate": false,
+      "estimand": "micro",
+      "estimate": 0.08333333333333333,
+      "interval": [
+        0.0,
+        0.25
+      ],
+      "paired": true,
+      "repetitions": 10000,
+      "seed": 101,
+      "small_cluster_warning": true,
+      "units": 12
+    }
+  },
+  "constant_gain": {
+    "averages": {
+      "family": 0.25,
+      "group": 0.25,
+      "language": {
+        "en": 0.25,
+        "hi": 0.25
+      },
+      "micro": 0.25,
+      "parent": 0.25
+    },
+    "group_macro": {
+      "cluster": "group",
+      "degenerate": true,
+      "estimand": "macro",
+      "estimate": 0.25,
+      "interval": [
+        0.25,
+        0.25
+      ],
+      "paired": true,
+      "repetitions": 10000,
+      "seed": 101,
+      "small_cluster_warning": true,
+      "units": 24
+    },
+    "group_micro": {
+      "cluster": "group",
+      "degenerate": true,
+      "estimand": "micro",
+      "estimate": 0.25,
+      "interval": [
+        0.25,
+        0.25
+      ],
+      "paired": true,
+      "repetitions": 10000,
+      "seed": 101,
+      "small_cluster_warning": true,
+      "units": 24
+    },
+    "parent_micro": {
+      "cluster": "parent",
+      "degenerate": true,
+      "estimand": "micro",
+      "estimate": 0.25,
+      "interval": [
+        0.25,
+        0.25
+      ],
+      "paired": true,
+      "repetitions": 10000,
+      "seed": 101,
+      "small_cluster_warning": true,
+      "units": 12
+    }
+  },
+  "identical": {
+    "averages": {
+      "family": 0.0,
+      "group": 0.0,
+      "language": {
+        "en": 0.0,
+        "hi": 0.0
+      },
+      "micro": 0.0,
+      "parent": 0.0
+    },
+    "group_macro": {
+      "cluster": "group",
+      "degenerate": true,
+      "estimand": "macro",
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "paired": true,
+      "repetitions": 10000,
+      "seed": 101,
+      "small_cluster_warning": true,
+      "units": 24
+    },
+    "group_micro": {
+      "cluster": "group",
+      "degenerate": true,
+      "estimand": "micro",
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "paired": true,
+      "repetitions": 10000,
+      "seed": 101,
+      "small_cluster_warning": true,
+      "units": 24
+    },
+    "parent_micro": {
+      "cluster": "parent",
+      "degenerate": true,
+      "estimand": "micro",
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "paired": true,
+      "repetitions": 10000,
+      "seed": 101,
+      "small_cluster_warning": true,
+      "units": 12
+    }
+  },
+  "independent": {
+    "averages": {
+      "family": 0.4895833333333333,
+      "group": 0.4895833333333333,
+      "language": {
+        "en": 0.5208333333333334,
+        "hi": 0.4583333333333333
+      },
+      "micro": 0.4895833333333333,
+      "parent": 0.4895833333333333
+    },
+    "group_macro": {
+      "cluster": "group",
+      "degenerate": false,
+      "estimand": "macro",
+      "estimate": 0.4895833333333333,
+      "interval": [
+        0.3958333333333333,
+        0.5833333333333334
+      ],
+      "paired": false,
+      "repetitions": 10000,
+      "seed": 101,
+      "small_cluster_warning": true,
+      "units": 24
+    },
+    "group_micro": {
+      "cluster": "group",
+      "degenerate": false,
+      "estimand": "micro",
+      "estimate": 0.4895833333333333,
+      "interval": [
+        0.3958333333333333,
+        0.5833333333333334
+      ],
+      "paired": false,
+      "repetitions": 10000,
+      "seed": 101,
+      "small_cluster_warning": true,
+      "units": 24
+    },
+    "parent_micro": {
+      "cluster": "parent",
+      "degenerate": false,
+      "estimand": "micro",
+      "estimate": 0.4895833333333333,
+      "interval": [
+        0.3958333333333333,
+        0.5833333333333334
+      ],
+      "paired": false,
+      "repetitions": 10000,
+      "seed": 101,
+      "small_cluster_warning": true,
+      "units": 12
+    }
+  },
+  "partial": {
+    "averages": {
+      "family": 0.5729166666666666,
+      "group": 0.5729166666666666,
+      "language": {
+        "en": 0.625,
+        "hi": 0.5208333333333334
+      },
+      "micro": 0.5729166666666666,
+      "parent": 0.5729166666666666
+    },
+    "group_macro": {
+      "cluster": "group",
+      "degenerate": false,
+      "estimand": "macro",
+      "estimate": 0.5729166666666666,
+      "interval": [
+        0.4270833333333333,
+        0.7083333333333334
+      ],
+      "paired": false,
+      "repetitions": 10000,
+      "seed": 101,
+      "small_cluster_warning": true,
+      "units": 24
+    },
+    "group_micro": {
+      "cluster": "group",
+      "degenerate": false,
+      "estimand": "micro",
+      "estimate": 0.5729166666666666,
+      "interval": [
+        0.4270833333333333,
+        0.7083333333333334
+      ],
+      "paired": false,
+      "repetitions": 10000,
+      "seed": 101,
+      "small_cluster_warning": true,
+      "units": 24
+    },
+    "parent_micro": {
+      "cluster": "parent",
+      "degenerate": false,
+      "estimand": "micro",
+      "estimate": 0.5729166666666666,
+      "interval": [
+        0.5104166666666666,
+        0.6354166666666666
+      ],
+      "paired": false,
+      "repetitions": 10000,
+      "seed": 101,
+      "small_cluster_warning": true,
+      "units": 12
+    }
+  },
+  "perfect": {
+    "averages": {
+      "family": 0.5,
+      "group": 0.5,
+      "language": {
+        "en": 0.5,
+        "hi": 0.5
+      },
+      "micro": 0.5,
+      "parent": 0.5
+    },
+    "group_macro": {
+      "cluster": "group",
+      "degenerate": false,
+      "estimand": "macro",
+      "estimate": 0.5,
+      "interval": [
+        0.2916666666666667,
+        0.7083333333333334
+      ],
+      "paired": false,
+      "repetitions": 10000,
+      "seed": 101,
+      "small_cluster_warning": true,
+      "units": 24
+    },
+    "group_micro": {
+      "cluster": "group",
+      "degenerate": false,
+      "estimand": "micro",
+      "estimate": 0.5,
+      "interval": [
+        0.2916666666666667,
+        0.7083333333333334
+      ],
+      "paired": false,
+      "repetitions": 10000,
+      "seed": 101,
+      "small_cluster_warning": true,
+      "units": 24
+    },
+    "parent_micro": {
+      "cluster": "parent",
+      "degenerate": true,
+      "estimand": "micro",
+      "estimate": 0.5,
+      "interval": [
+        0.5,
+        0.5
+      ],
+      "paired": false,
+      "repetitions": 10000,
+      "seed": 101,
+      "small_cluster_warning": true,
+      "units": 12
+    }
+  },
+  "source": "synthetic statistical verification only",
+  "unequal": {
+    "averages": {
+      "family": 0.425,
+      "group": 0.5,
+      "language": {
+        "en": 0.36363636363636365,
+        "hi": 0.36363636363636365
+      },
+      "micro": 0.36363636363636365,
+      "parent": 0.4659090909090909
+    },
+    "group_macro": {
+      "cluster": "group",
+      "degenerate": false,
+      "estimand": "macro",
+      "estimate": 0.5,
+      "interval": [
+        0.2916666666666667,
+        0.7083333333333334
+      ],
+      "paired": false,
+      "repetitions": 10000,
+      "seed": 101,
+      "small_cluster_warning": true,
+      "units": 24
+    },
+    "group_micro": {
+      "cluster": "group",
+      "degenerate": false,
+      "estimand": "micro",
+      "estimate": 0.36363636363636365,
+      "interval": [
+        0.16666666666666666,
+        0.6666666666666666
+      ],
+      "paired": false,
+      "repetitions": 10000,
+      "seed": 101,
+      "small_cluster_warning": true,
+      "units": 24
+    },
+    "parent_micro": {
+      "cluster": "parent",
+      "degenerate": false,
+      "estimand": "micro",
+      "estimate": 0.36363636363636365,
+      "interval": [
+        0.23529411764705882,
+        0.5
+      ],
+      "paired": false,
+      "repetitions": 10000,
+      "seed": 101,
+      "small_cluster_warning": true,
+      "units": 12
+    }
+  }
+}

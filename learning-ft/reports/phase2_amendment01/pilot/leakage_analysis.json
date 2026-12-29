@@ -1,0 +1,37 @@
+{
+  "cross_split": [],
+  "held_out_smoke_matches": 0,
+  "max_tokens": 2032,
+  "near": [],
+  "overlap_signatures": {
+    "authorization": 88,
+    "decisions": 0,
+    "declared": 0,
+    "group": 0,
+    "outcome": 42,
+    "parent": 0,
+    "recovery": 38,
+    "states": 52,
+    "statuses": 84,
+    "tools": 67
+  },
+  "passed": 3150,
+  "threshold": 0.8,
+  "token_totals": {
+    "challenge": 205679,
+    "challenge_supervised": 125468,
+    "test": 333137,
+    "test_supervised": 202366,
+    "train": 2670870,
+    "train_supervised": 1613828,
+    "validation": 348947,
+    "validation_supervised": 209015
+  },
+  "unique": {
+    "delexicalized": 3150,
+    "event": 1050,
+    "exact": 3150,
+    "group": 1050,
+    "normalized": 3150
+  }
+}

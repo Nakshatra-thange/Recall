@@ -1,0 +1,902 @@
+[
+ {
+  "collection": "calibration",
+  "id": "A01-C21375",
+  "method": "random"
+ },
+ {
+  "collection": "calibration",
+  "id": "A01-C11201",
+  "method": "random"
+ },
+ {
+  "collection": "calibration",
+  "id": "A01-C17758",
+  "method": "random"
+ },
+ {
+  "collection": "calibration",
+  "id": "A01-C05565",
+  "method": "random"
+ },
+ {
+  "collection": "calibration",
+  "id": "A01-C01001",
+  "method": "random"
+ },
+ {
+  "collection": "calibration",
+  "id": "A01-C04693",
+  "method": "random"
+ },
+ {
+  "collection": "calibration",
+  "id": "A01-C07201",
+  "method": "random"
+ },
+ {
+  "collection": "calibration",
+  "id": "A01-C02138",
+  "method": "random"
+ },
+ {
+  "collection": "calibration",
+  "id": "A01-C16168",
+  "method": "random"
+ },
+ {
+  "collection": "calibration",
+  "id": "A01-C12000",
+  "method": "targeted"
+ },
+ {
+  "collection": "calibration",
+  "id": "A01-C06356",
+  "method": "targeted"
+ },
+ {
+  "collection": "calibration",
+  "id": "A01-C13303",
+  "method": "targeted"
+ },
+ {
+  "collection": "calibration",
+  "id": "A01-C09285",
+  "method": "targeted"
+ },
+ {
+  "collection": "calibration",
+  "id": "A01-C23456",
+  "method": "targeted"
+ },
+ {
+  "collection": "calibration",
+  "id": "A01-C14638",
+  "method": "targeted"
+ },
+ {
+  "collection": "calibration",
+  "id": "A01-C03060",
+  "method": "targeted"
+ },
+ {
+  "collection": "calibration",
+  "id": "A01-C20183",
+  "method": "targeted"
+ },
+ {
+  "collection": "calibration",
+  "id": "A01-C22993",
+  "method": "targeted"
+ },
+ {
+  "collection": "calibration",
+  "id": "A01-C18885",
+  "method": "targeted"
+ },
+ {
+  "collection": "calibration",
+  "id": "A01-C17003",
+  "method": "targeted"
+ },
+ {
+  "collection": "calibration",
+  "id": "A01-C10093",
+  "method": "targeted"
+ },
+ {
+  "collection": "calibration",
+  "id": "A01-C20490",
+  "method": "stratified"
+ },
+ {
+  "collection": "calibration",
+  "id": "A01-C13121",
+  "method": "stratified"
+ },
+ {
+  "collection": "calibration",
+  "id": "A01-C11488",
+  "method": "stratified"
+ },
+ {
+  "collection": "calibration",
+  "id": "A01-C13680",
+  "method": "stratified"
+ },
+ {
+  "collection": "calibration",
+  "id": "A01-C08138",
+  "method": "stratified"
+ },
+ {
+  "collection": "calibration",
+  "id": "A01-C08833",
+  "method": "stratified"
+ },
+ {
+  "collection": "calibration",
+  "id": "A01-C02221",
+  "method": "stratified"
+ },
+ {
+  "collection": "calibration",
+  "id": "A01-C01493",
+  "method": "stratified"
+ },
+ {
+  "collection": "calibration",
+  "id": "A01-C07033",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C19995",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C00461",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C16993",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C21811",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C02093",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C05758",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C06495",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C07706",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C09313",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C14581",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C11558",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C13378",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C02626",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C23318",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C15883",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C12660",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C10586",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C03973",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C23520",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C18308",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C11233",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C08775",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C13751",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C07888",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C12031",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C15743",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C01513",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C00001",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C21071",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C03013",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C16050",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C05288",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C23878",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C18105",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C07088",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C10048",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C19875",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C04448",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C18958",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C22230",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C08201",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C08698",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C10890",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C21971",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C01918",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C13860",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C02501",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C16543",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C17596",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C12848",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C24058",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C06390",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C15341",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C05608",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C19635",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C22946",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C08323",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C03510",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C10778",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C08068",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C19021",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C13151",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C00598",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C02251",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C01688",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C14413",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C21315",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C17921",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C06763",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C20206",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C05483",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C11668",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C24271",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C04673",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C09163",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C15150",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C01136",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C22483",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C03360",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C10448",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C00838",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C18736",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C14231",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C07303",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C17370",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C20336",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C22813",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C14971",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C24473",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C05923",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C04305",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C11828",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C10273",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C09420",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C03221",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C04888",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C00930",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C14048",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C19258",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C15510",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C06851",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C17773",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C23116",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C04163",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C09613",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C17010",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C14651",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C15913",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C11565",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C12023",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C13318",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C21046",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C16586",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C02158",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C09316",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C18938",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C11293",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C07995",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C12581",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C23443",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C16231",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C05303",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C21508",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C13770",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C03023",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C10948",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C08865",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C01976",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C13198",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C07861",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C23918",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C00478",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C20670",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C02678",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C10063",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C16696",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C06518",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C01453",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C19065",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C13883",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C19828",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C05820",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C08156",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C12793",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C08640",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C24101",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C22033",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C18120",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C22961",
+  "method": "stratified"
+ },
+ {
+  "collection": "broader",
+  "id": "A01-C03958",
+  "method": "stratified"
+ }
+]

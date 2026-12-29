@@ -1,0 +1,37 @@
+{
+  "first": {
+    "processed/train.jsonl": "accb2ffa1051b92735402c2cd5ff13e8bf0e0daf8294406f220466e834aa432a",
+    "raw/candidates.jsonl": "182f130ec9597bd6244bbc0cc247f7fdbbf64c708c0281ff145a19b045de73bb",
+    "rejected/quarantine.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "review/sample.csv": "8e0a75a3ca375d1879e024fc8b41b28f61098c00283ce6ec9c563ae5917948cd",
+    "scenarios/paths.json": "9cd1902c53b9300d1867cb99b2e9d5d3bf5069498898dfecaa23ff9a59da84e0",
+    "schemas/conversation.json": "0178faee425001c2fa53115014c01782bdad71b294b903f79f0583dd9a61f166",
+    "splits/challenge.jsonl": "f1ebb4a5fe49d0e8d99d141c1ac30e6e2a99b86fdd4c53e091cb0e2677dfe9da",
+    "splits/test.jsonl": "ed84d2f6c4e45d7132f358ff453462f202c47091fe04afeb76e79c2edc9969bf",
+    "splits/train.jsonl": "702e8b39fb628633e36a39508e7f14f21e4cb9f9997a4475f02fd1ceedfa8cd1",
+    "splits/validation.jsonl": "ebe41491c4a5655fe1b1701c322594d94197584bdffe29712255eae1568f8388",
+    "validated/corpus.jsonl": "6767cb8c6f828b340a055e81845e26d8bf306650f9f1188feb72bf1c5f5fad87"
+  },
+  "manifest_and_data_match": true,
+  "report_matches": {
+    "dataset_statistics.json": true,
+    "leakage_analysis.json": true,
+    "loss_mask_examples.json": true,
+    "statistical_precision.json": true,
+    "token_statistics.json": true,
+    "validation_results.json": true
+  },
+  "second": {
+    "processed/train.jsonl": "accb2ffa1051b92735402c2cd5ff13e8bf0e0daf8294406f220466e834aa432a",
+    "raw/candidates.jsonl": "182f130ec9597bd6244bbc0cc247f7fdbbf64c708c0281ff145a19b045de73bb",
+    "rejected/quarantine.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "review/sample.csv": "8e0a75a3ca375d1879e024fc8b41b28f61098c00283ce6ec9c563ae5917948cd",
+    "scenarios/paths.json": "9cd1902c53b9300d1867cb99b2e9d5d3bf5069498898dfecaa23ff9a59da84e0",
+    "schemas/conversation.json": "0178faee425001c2fa53115014c01782bdad71b294b903f79f0583dd9a61f166",
+    "splits/challenge.jsonl": "f1ebb4a5fe49d0e8d99d141c1ac30e6e2a99b86fdd4c53e091cb0e2677dfe9da",
+    "splits/test.jsonl": "ed84d2f6c4e45d7132f358ff453462f202c47091fe04afeb76e79c2edc9969bf",
+    "splits/train.jsonl": "702e8b39fb628633e36a39508e7f14f21e4cb9f9997a4475f02fd1ceedfa8cd1",
+    "splits/validation.jsonl": "ebe41491c4a5655fe1b1701c322594d94197584bdffe29712255eae1568f8388",
+    "validated/corpus.jsonl": "6767cb8c6f828b340a055e81845e26d8bf306650f9f1188feb72bf1c5f5fad87"
+  }
+}

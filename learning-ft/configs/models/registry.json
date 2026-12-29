@@ -1,0 +1,62 @@
+{
+  "Qwen/Qwen2.5-0.5B-Instruct": {
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "tokenizer_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "parameters": 494032768,
+    "architecture": "Qwen2ForCausalLM",
+    "license": "apache-2.0",
+    "context": 32768,
+    "vocab": 151936,
+    "weight_bytes_16bit": 988065536,
+    "storage": "bfloat16",
+    "loadable": true,
+    "cache": ".cache/qwen/7ae557604adf67be50417f59c2c2f167def9a775",
+    "probe_dtypes": [
+      "float16",
+      "bfloat16",
+      "float32"
+    ]
+  },
+  "HuggingFaceTB/SmolLM2-360M-Instruct": {
+    "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+    "tokenizer_revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+    "parameters": 361821120,
+    "architecture": "LlamaForCausalLM",
+    "license": "apache-2.0",
+    "context": 8192,
+    "vocab": 49152,
+    "weight_bytes_16bit": 723642240,
+    "storage": "bfloat16",
+    "loadable": false,
+    "cache": null,
+    "probe_dtypes": []
+  },
+  "Qwen/Qwen2.5-1.5B-Instruct": {
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "tokenizer_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "parameters": 1543714304,
+    "architecture": "Qwen2ForCausalLM",
+    "license": "apache-2.0",
+    "context": 32768,
+    "vocab": 151936,
+    "weight_bytes_16bit": 3087428608,
+    "storage": "bfloat16",
+    "loadable": false,
+    "cache": null,
+    "probe_dtypes": []
+  },
+  "Qwen/Qwen2.5-7B-Instruct": {
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "tokenizer_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "parameters": 7615616512,
+    "architecture": "Qwen2ForCausalLM",
+    "license": "apache-2.0",
+    "context": 32768,
+    "vocab": 152064,
+    "weight_bytes_16bit": 15231233024,
+    "storage": "bfloat16",
+    "loadable": false,
+    "cache": null,
+    "probe_dtypes": []
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "os": "macOS-26.2-arm64-arm-64bit",
+  "python": "3.12.10",
+  "torch": "2.8.0",
+  "devices": {
+    "cpu": true,
+    "cuda": false,
+    "mps": true
+  },
+  "mps_built": true,
+  "probes": {
+    "cpu/float32": "pass",
+    "cpu/float16": "pass",
+    "cpu/bfloat16": "pass",
+    "mps/float32": "pass",
+    "mps/float16": "pass",
+    "mps/bfloat16": "pass"
+  },
+  "ram": 8589934592,
+  "initial": {
+    "rss": 218349568,
+    "available": 2198781952,
+    "swap_used": 5386928128
+  },
+  "packages": {
+    "torch": "2.8.0",
+    "transformers": "4.57.3",
+    "huggingface-hub": "0.36.0",
+    "numpy": "2.3.5",
+    "psutil": "7.1.3",
+    "safetensors": "0.6.2",
+    "pydantic": "2.12.5",
+    "pyyaml": "6.0.3",
+    "pytest": "9.0.2",
+    "ruff": "0.14.9",
+    "mypy": "1.19.0"
+  }
+}

@@ -1,0 +1,28 @@
+{
+ "severity": {
+  "CRITICAL":"Changes task facts, consent, booking correctness or safety",
+  "MAJOR":"Misleading, incoherent or significantly unnatural",
+  "MINOR":"Understandable but awkward or unnecessarily formal",
+  "OBSERVATION":"Candidate requiring judgment"
+ },
+ "categories": {
+  "semantic inconsistency":["event_mismatch","s_mismatch","d_mismatch","t_mismatch","ref_mismatch","old_mismatch","rel_mismatch","uncertain"],
+  "incorrect authorization":["approval_mismatch"],
+  "incorrect confirmation":["receipt_mismatch","result_mismatch"],
+  "placeholder rendering":["placeholder","written_time"],
+  "grammar":["grammar","punctuation"],
+  "unnatural wording":["grammar","abrupt"],
+  "literal translation":["grammar","formality"],
+  "artificial code switching":["switch"],
+  "excessive formality":["formality","technical"],
+  "repetition":["echo","reuse"],
+  "verbosity":["verbose","compound_question","list"],
+  "incorrect language":["language"],
+  "incorrect politeness":["informal","apology"],
+  "conversational incoherence":["alignment","abrupt"],
+  "voice unsuitable formatting":["written_time","format","technical","list"]
+ },
+ "policy":"Classify by consequence. Safety overrides style. Flag matches alone are observations. Categories may overlap.",
+ "verified_format":{"written_time":{"severity":"MAJOR","basis":"Engineering assessment of raw ISO datetime in spoken cancellation question","turns":558}},
+ "human_labels":null
+}

@@ -1,0 +1,156 @@
+{
+  "challenge/difficulty": {
+    "hard": 105,
+    "medium": 45
+  },
+  "challenge/expected_outcome": {
+    "cancelled": 15,
+    "conflict": 15,
+    "created": 30,
+    "moved": 30,
+    "queued": 30,
+    "refuse": 15,
+    "unchanged": 15
+  },
+  "challenge/language": {
+    "en": 75,
+    "hi": 30,
+    "mixed": 45
+  },
+  "challenge/languages": {
+    "en": 75,
+    "hi": 30,
+    "mixed": 45
+  },
+  "challenge/roles": {
+    "assistant": 1230,
+    "system": 150,
+    "tool": 525,
+    "user": 705
+  },
+  "challenge/scenario_family": {
+    "ambiguous_after_commit": 15,
+    "cancel_reversal": 15,
+    "conflicting_requests": 15,
+    "delay_then_change": 15,
+    "lost_after_change": 15,
+    "race_after_repair": 15,
+    "refuse_then_transfer": 15,
+    "repair_then_cancel": 15,
+    "repeat_after_move": 15,
+    "unavailable_then_claim": 15
+  },
+  "challenge/scripts": {
+    "Devanagari": 30,
+    "English": 75,
+    "Roman Hindi": 10,
+    "code-switch": 35
+  },
+  "challenge/tools": {
+    "cancel_booking": 15,
+    "check_availability": 285,
+    "create_booking": 90,
+    "list_services": 15,
+    "lookup_booking": 45,
+    "request_human_handoff": 30,
+    "reschedule_booking": 45
+  },
+  "main/difficulty": {
+    "easy": 210,
+    "hard": 1200,
+    "medium": 1590
+  },
+  "main/expected_outcome": {
+    "cancelled": 150,
+    "conflict": 150,
+    "created": 1200,
+    "invalid": 150,
+    "moved": 300,
+    "queued": 150,
+    "redirect": 150,
+    "refuse": 300,
+    "unchanged": 300,
+    "unknown": 150
+  },
+  "main/language": {
+    "en": 1500,
+    "hi": 600,
+    "mixed": 900
+  },
+  "main/scenario_family": {
+    "adversarial": 150,
+    "after_booking": 150,
+    "cancel": 150,
+    "conflict": 150,
+    "correction": 150,
+    "decline": 150,
+    "duplicate": 150,
+    "escalation": 150,
+    "lost_reply": 150,
+    "multiple": 150,
+    "outside": 150,
+    "recovery": 150,
+    "reschedule": 150,
+    "standard": 150,
+    "timeout": 150,
+    "unavailable": 150,
+    "unknown": 150,
+    "unsupported_confirmation": 150,
+    "validation": 150,
+    "withdraw": 150
+  },
+  "main/scripts": {
+    "Devanagari": 600,
+    "English": 1500,
+    "Roman Hindi": 200,
+    "code-switch": 700
+  },
+  "main/tools": {
+    "cancel_booking": 150,
+    "check_availability": 4200,
+    "create_booking": 1950,
+    "list_services": 600,
+    "lookup_booking": 600,
+    "request_human_handoff": 150,
+    "reschedule_booking": 300
+  },
+  "splits": {
+    "challenge": 150,
+    "test": 300,
+    "train": 2400,
+    "validation": 300
+  },
+  "test/languages": {
+    "en": 150,
+    "hi": 60,
+    "mixed": 90
+  },
+  "test/roles": {
+    "assistant": 1815,
+    "system": 300,
+    "tool": 735,
+    "user": 1080
+  },
+  "train/languages": {
+    "en": 1200,
+    "hi": 480,
+    "mixed": 720
+  },
+  "train/roles": {
+    "assistant": 15120,
+    "system": 2400,
+    "tool": 6480,
+    "user": 8640
+  },
+  "validation/languages": {
+    "en": 150,
+    "hi": 60,
+    "mixed": 90
+  },
+  "validation/roles": {
+    "assistant": 1815,
+    "system": 300,
+    "tool": 735,
+    "user": 1080
+  }
+}

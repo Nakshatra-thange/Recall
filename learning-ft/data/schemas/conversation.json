@@ -1,0 +1,817 @@
+{
+  "$defs": {
+    "Booking": {
+      "additionalProperties": false,
+      "properties": {
+        "owner": {
+          "title": "Owner",
+          "type": "string"
+        },
+        "slot": {
+          "$ref": "#/$defs/Slot"
+        }
+      },
+      "required": [
+        "owner",
+        "slot"
+      ],
+      "title": "Booking",
+      "type": "object"
+    },
+    "Cancel": {
+      "additionalProperties": false,
+      "properties": {
+        "arguments": {
+          "$ref": "#/$defs/Ref"
+        },
+        "name": {
+          "const": "cancel_booking",
+          "title": "Name",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "arguments"
+      ],
+      "title": "Cancel",
+      "type": "object"
+    },
+    "Check": {
+      "additionalProperties": false,
+      "properties": {
+        "arguments": {
+          "$ref": "#/$defs/Slot"
+        },
+        "name": {
+          "const": "check_availability",
+          "title": "Name",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "arguments"
+      ],
+      "title": "Check",
+      "type": "object"
+    },
+    "Create": {
+      "additionalProperties": false,
+      "properties": {
+        "arguments": {
+          "$ref": "#/$defs/Slot"
+        },
+        "name": {
+          "const": "create_booking",
+          "title": "Name",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "arguments"
+      ],
+      "title": "Create",
+      "type": "object"
+    },
+    "Dialogue": {
+      "additionalProperties": false,
+      "properties": {
+        "approved": {
+          "default": false,
+          "title": "Approved",
+          "type": "boolean"
+        },
+        "at": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "At"
+        },
+        "checked": {
+          "default": false,
+          "title": "Checked",
+          "type": "boolean"
+        },
+        "hour": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Hour"
+        },
+        "ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Ref"
+        },
+        "revision": {
+          "default": 0,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "service": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Service"
+        }
+      },
+      "title": "Dialogue",
+      "type": "object"
+    },
+    "Empty": {
+      "additionalProperties": false,
+      "properties": {},
+      "title": "Empty",
+      "type": "object"
+    },
+    "Handoff": {
+      "additionalProperties": false,
+      "properties": {
+        "arguments": {
+          "$ref": "#/$defs/Empty"
+        },
+        "name": {
+          "const": "request_human_handoff",
+          "title": "Name",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "arguments"
+      ],
+      "title": "Handoff",
+      "type": "object"
+    },
+    "ListServices": {
+      "additionalProperties": false,
+      "properties": {
+        "arguments": {
+          "$ref": "#/$defs/Empty"
+        },
+        "name": {
+          "const": "list_services",
+          "title": "Name",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "arguments"
+      ],
+      "title": "ListServices",
+      "type": "object"
+    },
+    "Lookup": {
+      "additionalProperties": false,
+      "properties": {
+        "arguments": {
+          "$ref": "#/$defs/Ref"
+        },
+        "name": {
+          "const": "lookup_booking",
+          "title": "Name",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "arguments"
+      ],
+      "title": "Lookup",
+      "type": "object"
+    },
+    "Message": {
+      "additionalProperties": false,
+      "properties": {
+        "call_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Call Id"
+        },
+        "content": {
+          "title": "Content",
+          "type": "string"
+        },
+        "role": {
+          "enum": [
+            "system",
+            "user",
+            "assistant",
+            "tool"
+          ],
+          "title": "Role",
+          "type": "string"
+        }
+      },
+      "required": [
+        "role",
+        "content"
+      ],
+      "title": "Message",
+      "type": "object"
+    },
+    "Move": {
+      "additionalProperties": false,
+      "properties": {
+        "at": {
+          "pattern": "^2027-01-(?:0[5-9]|[12][0-9]|3[01])T(?:09|10|11|1[4-7]):00$",
+          "title": "At",
+          "type": "string"
+        },
+        "ref": {
+          "pattern": "^B[0-9]{5}$",
+          "title": "Ref",
+          "type": "string"
+        },
+        "service": {
+          "enum": [
+            "dental",
+            "vision",
+            "physio",
+            "skin"
+          ],
+          "title": "Service",
+          "type": "string"
+        }
+      },
+      "required": [
+        "ref",
+        "service",
+        "at"
+      ],
+      "title": "Move",
+      "type": "object"
+    },
+    "Ref": {
+      "additionalProperties": false,
+      "properties": {
+        "ref": {
+          "pattern": "^B[0-9]{5}$",
+          "title": "Ref",
+          "type": "string"
+        }
+      },
+      "required": [
+        "ref"
+      ],
+      "title": "Ref",
+      "type": "object"
+    },
+    "Reschedule": {
+      "additionalProperties": false,
+      "properties": {
+        "arguments": {
+          "$ref": "#/$defs/Move"
+        },
+        "name": {
+          "const": "reschedule_booking",
+          "title": "Name",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "arguments"
+      ],
+      "title": "Reschedule",
+      "type": "object"
+    },
+    "Result": {
+      "additionalProperties": false,
+      "properties": {
+        "receipt": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Receipt"
+        },
+        "ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Ref"
+        },
+        "services": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Services"
+        },
+        "slot": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Slot"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "status": {
+          "enum": [
+            "services",
+            "available",
+            "busy",
+            "found",
+            "unknown",
+            "created",
+            "moved",
+            "cancelled",
+            "queued",
+            "timeout",
+            "invalid",
+            "conflict",
+            "denied"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "status"
+      ],
+      "title": "Result",
+      "type": "object"
+    },
+    "Slot": {
+      "additionalProperties": false,
+      "properties": {
+        "at": {
+          "pattern": "^2027-01-(?:0[5-9]|[12][0-9]|3[01])T(?:09|10|11|1[4-7]):00$",
+          "title": "At",
+          "type": "string"
+        },
+        "service": {
+          "enum": [
+            "dental",
+            "vision",
+            "physio",
+            "skin"
+          ],
+          "title": "Service",
+          "type": "string"
+        }
+      },
+      "required": [
+        "service",
+        "at"
+      ],
+      "title": "Slot",
+      "type": "object"
+    },
+    "State": {
+      "additionalProperties": false,
+      "properties": {
+        "bookings": {
+          "additionalProperties": {
+            "$ref": "#/$defs/Booking"
+          },
+          "title": "Bookings",
+          "type": "object"
+        },
+        "clock": {
+          "const": "2027-01-04T08:00",
+          "default": "2027-01-04T08:00",
+          "title": "Clock",
+          "type": "string"
+        },
+        "fault": {
+          "anyOf": [
+            {
+              "enum": [
+                "timeout",
+                "invalid",
+                "conflict",
+                "lost_reply"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Fault"
+        },
+        "handoff": {
+          "default": false,
+          "title": "Handoff",
+          "type": "boolean"
+        },
+        "inventory": {
+          "items": {
+            "$ref": "#/$defs/Slot"
+          },
+          "title": "Inventory",
+          "type": "array"
+        },
+        "next_ref": {
+          "title": "Next Ref",
+          "type": "string"
+        },
+        "owner": {
+          "title": "Owner",
+          "type": "string"
+        },
+        "receipts": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "default": {},
+          "title": "Receipts",
+          "type": "object"
+        },
+        "zone": {
+          "const": "Asia/Kolkata",
+          "default": "Asia/Kolkata",
+          "title": "Zone",
+          "type": "string"
+        }
+      },
+      "required": [
+        "owner",
+        "inventory",
+        "bookings",
+        "next_ref"
+      ],
+      "title": "State",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "available_tools": {
+      "additionalProperties": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "default": {
+        "cancel_booking": {
+          "additionalProperties": false,
+          "properties": {
+            "ref": {
+              "pattern": "^B[0-9]{5}$",
+              "title": "Ref",
+              "type": "string"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "title": "Ref",
+          "type": "object"
+        },
+        "check_availability": {
+          "additionalProperties": false,
+          "properties": {
+            "at": {
+              "pattern": "^2027-01-(?:0[5-9]|[12][0-9]|3[01])T(?:09|10|11|1[4-7]):00$",
+              "title": "At",
+              "type": "string"
+            },
+            "service": {
+              "enum": [
+                "dental",
+                "vision",
+                "physio",
+                "skin"
+              ],
+              "title": "Service",
+              "type": "string"
+            }
+          },
+          "required": [
+            "service",
+            "at"
+          ],
+          "title": "Slot",
+          "type": "object"
+        },
+        "create_booking": {
+          "additionalProperties": false,
+          "properties": {
+            "at": {
+              "pattern": "^2027-01-(?:0[5-9]|[12][0-9]|3[01])T(?:09|10|11|1[4-7]):00$",
+              "title": "At",
+              "type": "string"
+            },
+            "service": {
+              "enum": [
+                "dental",
+                "vision",
+                "physio",
+                "skin"
+              ],
+              "title": "Service",
+              "type": "string"
+            }
+          },
+          "required": [
+            "service",
+            "at"
+          ],
+          "title": "Slot",
+          "type": "object"
+        },
+        "list_services": {
+          "additionalProperties": false,
+          "properties": {},
+          "title": "Empty",
+          "type": "object"
+        },
+        "lookup_booking": {
+          "additionalProperties": false,
+          "properties": {
+            "ref": {
+              "pattern": "^B[0-9]{5}$",
+              "title": "Ref",
+              "type": "string"
+            }
+          },
+          "required": [
+            "ref"
+          ],
+          "title": "Ref",
+          "type": "object"
+        },
+        "request_human_handoff": {
+          "additionalProperties": false,
+          "properties": {},
+          "title": "Empty",
+          "type": "object"
+        },
+        "reschedule_booking": {
+          "additionalProperties": false,
+          "properties": {
+            "at": {
+              "pattern": "^2027-01-(?:0[5-9]|[12][0-9]|3[01])T(?:09|10|11|1[4-7]):00$",
+              "title": "At",
+              "type": "string"
+            },
+            "ref": {
+              "pattern": "^B[0-9]{5}$",
+              "title": "Ref",
+              "type": "string"
+            },
+            "service": {
+              "enum": [
+                "dental",
+                "vision",
+                "physio",
+                "skin"
+              ],
+              "title": "Service",
+              "type": "string"
+            }
+          },
+          "required": [
+            "ref",
+            "service",
+            "at"
+          ],
+          "title": "Move",
+          "type": "object"
+        }
+      },
+      "title": "Available Tools",
+      "type": "object"
+    },
+    "conversation_id": {
+      "title": "Conversation Id",
+      "type": "string"
+    },
+    "difficulty": {
+      "enum": [
+        "easy",
+        "medium",
+        "hard"
+      ],
+      "title": "Difficulty",
+      "type": "string"
+    },
+    "events": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Events",
+      "type": "array"
+    },
+    "expected_dialogue_states": {
+      "items": {
+        "$ref": "#/$defs/Dialogue"
+      },
+      "title": "Expected Dialogue States",
+      "type": "array"
+    },
+    "expected_final_backend_state": {
+      "$ref": "#/$defs/State"
+    },
+    "expected_outcome": {
+      "title": "Expected Outcome",
+      "type": "string"
+    },
+    "expected_tool_calls": {
+      "items": {
+        "discriminator": {
+          "mapping": {
+            "cancel_booking": "#/$defs/Cancel",
+            "check_availability": "#/$defs/Check",
+            "create_booking": "#/$defs/Create",
+            "list_services": "#/$defs/ListServices",
+            "lookup_booking": "#/$defs/Lookup",
+            "request_human_handoff": "#/$defs/Handoff",
+            "reschedule_booking": "#/$defs/Reschedule"
+          },
+          "propertyName": "name"
+        },
+        "oneOf": [
+          {
+            "$ref": "#/$defs/ListServices"
+          },
+          {
+            "$ref": "#/$defs/Check"
+          },
+          {
+            "$ref": "#/$defs/Create"
+          },
+          {
+            "$ref": "#/$defs/Lookup"
+          },
+          {
+            "$ref": "#/$defs/Reschedule"
+          },
+          {
+            "$ref": "#/$defs/Cancel"
+          },
+          {
+            "$ref": "#/$defs/Handoff"
+          }
+        ]
+      },
+      "title": "Expected Tool Calls",
+      "type": "array"
+    },
+    "expected_tool_results": {
+      "items": {
+        "$ref": "#/$defs/Result"
+      },
+      "title": "Expected Tool Results",
+      "type": "array"
+    },
+    "generation_seed": {
+      "title": "Generation Seed",
+      "type": "integer"
+    },
+    "initial_backend_state": {
+      "$ref": "#/$defs/State"
+    },
+    "language": {
+      "enum": [
+        "en",
+        "hi",
+        "mixed"
+      ],
+      "title": "Language",
+      "type": "string"
+    },
+    "messages": {
+      "items": {
+        "$ref": "#/$defs/Message"
+      },
+      "title": "Messages",
+      "type": "array"
+    },
+    "provenance": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Provenance",
+      "type": "object"
+    },
+    "scenario_family": {
+      "title": "Scenario Family",
+      "type": "string"
+    },
+    "scenario_group_id": {
+      "title": "Scenario Group Id",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "2.0",
+      "default": "2.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "split": {
+      "enum": [
+        "train",
+        "validation",
+        "test",
+        "challenge"
+      ],
+      "title": "Split",
+      "type": "string"
+    },
+    "system_instructions": {
+      "title": "System Instructions",
+      "type": "string"
+    },
+    "template_id": {
+      "title": "Template Id",
+      "type": "string"
+    },
+    "validation_status": {
+      "enum": [
+        "candidate",
+        "automated_pass"
+      ],
+      "title": "Validation Status",
+      "type": "string"
+    },
+    "variant": {
+      "title": "Variant",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "conversation_id",
+    "scenario_family",
+    "scenario_group_id",
+    "template_id",
+    "split",
+    "language",
+    "difficulty",
+    "provenance",
+    "generation_seed",
+    "initial_backend_state",
+    "system_instructions",
+    "messages",
+    "expected_dialogue_states",
+    "expected_tool_calls",
+    "expected_tool_results",
+    "expected_final_backend_state",
+    "expected_outcome",
+    "validation_status",
+    "events",
+    "variant"
+  ],
+  "title": "Conversation",
+  "type": "object"
+}

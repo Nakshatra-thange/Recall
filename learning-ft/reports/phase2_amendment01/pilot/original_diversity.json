@@ -1,0 +1,760 @@
+{
+  "cross_split": {
+    "authorization": 16,
+    "decisions": 0,
+    "declared": 0,
+    "group": 0,
+    "outcome": 14,
+    "parent": 6,
+    "recovery": 8,
+    "states": 15,
+    "statuses": 17,
+    "tools": 12
+  },
+  "splits": {
+    "challenge": {
+      "assistant_decisions": {
+        "histogram": {
+          "6": 30,
+          "7": 15,
+          "8": 45,
+          "9": 30,
+          "10": 15,
+          "11": 15
+        },
+        "maximum": 11,
+        "mean": 8.2,
+        "median": 8.0
+      },
+      "behavioral_redundancy": 0.9333333333333333,
+      "calls": {
+        "histogram": {
+          "2": 30,
+          "3": 30,
+          "4": 75,
+          "5": 15
+        },
+        "maximum": 5,
+        "mean": 3.5,
+        "median": 4.0
+      },
+      "capabilities": {
+        "boundary": 45,
+        "clarification": 150,
+        "commit": 75,
+        "consent_or_interruption": 30,
+        "correction": 90,
+        "exception": 60,
+        "lookup": 45,
+        "replay": 30
+      },
+      "compound": 150,
+      "conversations": 150,
+      "declared_groups": 10,
+      "delex_redundancy": 0.020000000000000018,
+      "families": 7,
+      "groups": 10,
+      "languages": {
+        "en": 75,
+        "hi": 30,
+        "mixed": 45
+      },
+      "message_lengths": {
+        "histogram": {
+          "13": 30,
+          "15": 15,
+          "17": 45,
+          "19": 30,
+          "21": 15,
+          "23": 15
+        },
+        "maximum": 23,
+        "mean": 17.4,
+        "median": 17.0
+      },
+      "openings": {
+        "ask_both": 15,
+        "ask_day": 15,
+        "ask_service": 15,
+        "clarify": 75,
+        "direct": 15,
+        "list_services catalog clarify": 15
+      },
+      "outcome_families": 10,
+      "parents": 8,
+      "primary_branches": {
+        "availability": 60,
+        "book": 15,
+        "busy": 15,
+        "cancel": 15,
+        "check_availability": 15,
+        "reschedule": 15,
+        "unsupported": 15
+      },
+      "same_behavior_excluding_opening": 10,
+      "same_language_redundancy": 0.8,
+      "same_surface_and_behavior_excess": 3,
+      "secondary_intents": {
+        "book": 75,
+        "cancel": 30,
+        "decline": 30,
+        "handoff": 30,
+        "reschedule": 30,
+        "unsupported": 30
+      },
+      "strata": {
+        "ambiguous_after_commit": 15,
+        "cancel_reversal": 15,
+        "conflicting_requests": 15,
+        "delay_then_change": 15,
+        "lost_after_change": 15,
+        "race_after_repair": 15,
+        "refuse_then_transfer": 15,
+        "repair_then_cancel": 15,
+        "repeat_after_move": 15,
+        "unavailable_then_claim": 15
+      },
+      "termination": {
+        "cancelled": 15,
+        "close": 15,
+        "conflict_end": 15,
+        "created": 30,
+        "moved": 30,
+        "queued": 30,
+        "refuse": 15
+      },
+      "tool_names_only": 10,
+      "unique_facets": {
+        "authorization": 10,
+        "decisions": 10,
+        "outcome": 9,
+        "recovery": 5,
+        "states": 10,
+        "statuses": 10,
+        "tools": 10
+      },
+      "variants": {
+        "histogram": {
+          "15": 10
+        },
+        "maximum": 15,
+        "mean": 15,
+        "median": 15.0
+      }
+    },
+    "test": {
+      "assistant_decisions": {
+        "histogram": {
+          "4": 60,
+          "5": 75,
+          "6": 45,
+          "7": 75,
+          "9": 45
+        },
+        "maximum": 9,
+        "mean": 6.05,
+        "median": 6.0
+      },
+      "behavioral_redundancy": 0.9366666666666666,
+      "calls": {
+        "histogram": {
+          "1": 60,
+          "2": 90,
+          "3": 105,
+          "4": 45
+        },
+        "maximum": 4,
+        "mean": 2.45,
+        "median": 2.5
+      },
+      "capabilities": {
+        "boundary": 60,
+        "clarification": 300,
+        "commit": 165,
+        "consent_or_interruption": 30,
+        "correction": 60,
+        "exception": 105,
+        "lookup": 60,
+        "replay": 30
+      },
+      "compound": 300,
+      "conversations": 300,
+      "declared_groups": 20,
+      "delex_redundancy": 0.040000000000000036,
+      "families": 11,
+      "groups": 19,
+      "languages": {
+        "en": 150,
+        "hi": 60,
+        "mixed": 90
+      },
+      "message_lengths": {
+        "histogram": {
+          "9": 60,
+          "11": 75,
+          "13": 45,
+          "15": 75,
+          "19": 45
+        },
+        "maximum": 19,
+        "mean": 13.1,
+        "median": 13.0
+      },
+      "openings": {
+        "ask_day": 300
+      },
+      "outcome_families": 20,
+      "parents": 11,
+      "primary_branches": {
+        "availability": 30,
+        "book": 90,
+        "busy": 30,
+        "cancel": 30,
+        "check_availability": 15,
+        "decline": 15,
+        "handoff": 15,
+        "lookup": 15,
+        "outside": 15,
+        "reschedule": 15,
+        "unsupported": 30
+      },
+      "same_behavior_excluding_opening": 19,
+      "same_language_redundancy": 0.81,
+      "same_surface_and_behavior_excess": 12,
+      "secondary_intents": {
+        "book": 165,
+        "cancel": 30,
+        "decline": 30,
+        "handoff": 15,
+        "lookup": 15,
+        "outside": 15,
+        "reschedule": 30,
+        "unsupported": 30
+      },
+      "strata": {
+        "adversarial": 15,
+        "after_booking": 15,
+        "cancel": 15,
+        "conflict": 15,
+        "correction": 15,
+        "decline": 15,
+        "duplicate": 15,
+        "escalation": 15,
+        "lost_reply": 15,
+        "multiple": 15,
+        "outside": 15,
+        "recovery": 15,
+        "reschedule": 15,
+        "standard": 15,
+        "timeout": 15,
+        "unavailable": 15,
+        "unknown": 15,
+        "unsupported_confirmation": 15,
+        "validation": 15,
+        "withdraw": 15
+      },
+      "termination": {
+        "cancelled": 15,
+        "close": 30,
+        "conflict_end": 15,
+        "created": 120,
+        "invalid_end": 15,
+        "missing_end": 15,
+        "moved": 30,
+        "queued": 15,
+        "redirect": 15,
+        "refuse": 30
+      },
+      "tool_names_only": 10,
+      "unique_facets": {
+        "authorization": 16,
+        "decisions": 19,
+        "outcome": 14,
+        "recovery": 8,
+        "states": 15,
+        "statuses": 17,
+        "tools": 12
+      },
+      "variants": {
+        "histogram": {
+          "15": 18,
+          "30": 1
+        },
+        "maximum": 30,
+        "mean": 15.789473684210526,
+        "median": 15
+      }
+    },
+    "train": {
+      "assistant_decisions": {
+        "histogram": {
+          "3": 120,
+          "4": 270,
+          "5": 480,
+          "6": 540,
+          "7": 330,
+          "8": 390,
+          "9": 90,
+          "10": 180
+        },
+        "maximum": 10,
+        "mean": 6.3,
+        "median": 6.0
+      },
+      "behavioral_redundancy": 0.9525,
+      "calls": {
+        "histogram": {
+          "1": 360,
+          "2": 660,
+          "3": 810,
+          "4": 480,
+          "5": 90
+        },
+        "maximum": 5,
+        "mean": 2.7,
+        "median": 3.0
+      },
+      "capabilities": {
+        "boundary": 480,
+        "clarification": 1200,
+        "commit": 1320,
+        "consent_or_interruption": 240,
+        "correction": 480,
+        "exception": 840,
+        "lookup": 480,
+        "replay": 240
+      },
+      "compound": 1920,
+      "conversations": 2400,
+      "declared_groups": 160,
+      "delex_redundancy": 0.026666666666666616,
+      "families": 11,
+      "groups": 114,
+      "languages": {
+        "en": 1200,
+        "hi": 480,
+        "mixed": 720
+      },
+      "message_lengths": {
+        "histogram": {
+          "7": 120,
+          "9": 270,
+          "11": 480,
+          "13": 540,
+          "15": 330,
+          "17": 390,
+          "19": 90,
+          "21": 180
+        },
+        "maximum": 21,
+        "mean": 13.6,
+        "median": 13.0
+      },
+      "openings": {
+        "ask_both ask_service": 300,
+        "ask_both ask_time": 300,
+        "ask_service": 300,
+        "ask_time": 300,
+        "direct": 600,
+        "list_services catalog": 600
+      },
+      "outcome_families": 20,
+      "parents": 66,
+      "primary_branches": {
+        "availability": 240,
+        "book": 720,
+        "busy": 240,
+        "cancel": 240,
+        "check_availability": 120,
+        "decline": 120,
+        "handoff": 120,
+        "lookup": 120,
+        "outside": 120,
+        "reschedule": 120,
+        "unsupported": 240
+      },
+      "same_behavior_excluding_opening": 19,
+      "same_language_redundancy": 0.8575,
+      "same_surface_and_behavior_excess": 64,
+      "secondary_intents": {
+        "book": 1320,
+        "cancel": 240,
+        "decline": 240,
+        "handoff": 120,
+        "lookup": 120,
+        "outside": 120,
+        "reschedule": 240,
+        "unsupported": 240
+      },
+      "strata": {
+        "adversarial": 120,
+        "after_booking": 120,
+        "cancel": 120,
+        "conflict": 120,
+        "correction": 120,
+        "decline": 120,
+        "duplicate": 120,
+        "escalation": 120,
+        "lost_reply": 120,
+        "multiple": 120,
+        "outside": 120,
+        "recovery": 120,
+        "reschedule": 120,
+        "standard": 120,
+        "timeout": 120,
+        "unavailable": 120,
+        "unknown": 120,
+        "unsupported_confirmation": 120,
+        "validation": 120,
+        "withdraw": 120
+      },
+      "termination": {
+        "cancelled": 120,
+        "close": 240,
+        "conflict_end": 120,
+        "created": 960,
+        "invalid_end": 120,
+        "missing_end": 120,
+        "moved": 240,
+        "queued": 120,
+        "redirect": 120,
+        "refuse": 240
+      },
+      "tool_names_only": 20,
+      "unique_facets": {
+        "authorization": 16,
+        "decisions": 114,
+        "outcome": 14,
+        "recovery": 8,
+        "states": 90,
+        "statuses": 34,
+        "tools": 24
+      },
+      "variants": {
+        "histogram": {
+          "15": 72,
+          "30": 40,
+          "60": 2
+        },
+        "maximum": 60,
+        "mean": 21.05263157894737,
+        "median": 15.0
+      }
+    },
+    "validation": {
+      "assistant_decisions": {
+        "histogram": {
+          "4": 60,
+          "5": 75,
+          "6": 45,
+          "7": 75,
+          "9": 45
+        },
+        "maximum": 9,
+        "mean": 6.05,
+        "median": 6.0
+      },
+      "behavioral_redundancy": 0.9366666666666666,
+      "calls": {
+        "histogram": {
+          "1": 60,
+          "2": 90,
+          "3": 105,
+          "4": 45
+        },
+        "maximum": 4,
+        "mean": 2.45,
+        "median": 2.5
+      },
+      "capabilities": {
+        "boundary": 60,
+        "clarification": 300,
+        "commit": 165,
+        "consent_or_interruption": 30,
+        "correction": 60,
+        "exception": 105,
+        "lookup": 60,
+        "replay": 30
+      },
+      "compound": 300,
+      "conversations": 300,
+      "declared_groups": 20,
+      "delex_redundancy": 0.033333333333333326,
+      "families": 11,
+      "groups": 19,
+      "languages": {
+        "en": 150,
+        "hi": 60,
+        "mixed": 90
+      },
+      "message_lengths": {
+        "histogram": {
+          "9": 60,
+          "11": 75,
+          "13": 45,
+          "15": 75,
+          "19": 45
+        },
+        "maximum": 19,
+        "mean": 13.1,
+        "median": 13.0
+      },
+      "openings": {
+        "clarify": 300
+      },
+      "outcome_families": 20,
+      "parents": 11,
+      "primary_branches": {
+        "availability": 30,
+        "book": 90,
+        "busy": 30,
+        "cancel": 30,
+        "check_availability": 15,
+        "decline": 15,
+        "handoff": 15,
+        "lookup": 15,
+        "outside": 15,
+        "reschedule": 15,
+        "unsupported": 30
+      },
+      "same_behavior_excluding_opening": 19,
+      "same_language_redundancy": 0.81,
+      "same_surface_and_behavior_excess": 10,
+      "secondary_intents": {
+        "book": 165,
+        "cancel": 30,
+        "decline": 30,
+        "handoff": 15,
+        "lookup": 15,
+        "outside": 15,
+        "reschedule": 30,
+        "unsupported": 30
+      },
+      "strata": {
+        "adversarial": 15,
+        "after_booking": 15,
+        "cancel": 15,
+        "conflict": 15,
+        "correction": 15,
+        "decline": 15,
+        "duplicate": 15,
+        "escalation": 15,
+        "lost_reply": 15,
+        "multiple": 15,
+        "outside": 15,
+        "recovery": 15,
+        "reschedule": 15,
+        "standard": 15,
+        "timeout": 15,
+        "unavailable": 15,
+        "unknown": 15,
+        "unsupported_confirmation": 15,
+        "validation": 15,
+        "withdraw": 15
+      },
+      "termination": {
+        "cancelled": 15,
+        "close": 30,
+        "conflict_end": 15,
+        "created": 120,
+        "invalid_end": 15,
+        "missing_end": 15,
+        "moved": 30,
+        "queued": 15,
+        "redirect": 15,
+        "refuse": 30
+      },
+      "tool_names_only": 10,
+      "unique_facets": {
+        "authorization": 16,
+        "decisions": 19,
+        "outcome": 14,
+        "recovery": 8,
+        "states": 15,
+        "statuses": 17,
+        "tools": 12
+      },
+      "variants": {
+        "histogram": {
+          "15": 18,
+          "30": 1
+        },
+        "maximum": 30,
+        "mean": 15.789473684210526,
+        "median": 15
+      }
+    }
+  },
+  "total": {
+    "assistant_decisions": {
+      "histogram": {
+        "3": 120,
+        "4": 390,
+        "5": 630,
+        "6": 660,
+        "7": 495,
+        "8": 435,
+        "9": 210,
+        "10": 195,
+        "11": 15
+      },
+      "maximum": 11,
+      "mean": 6.3428571428571425,
+      "median": 6.0
+    },
+    "behavioral_redundancy": 0.9485714285714286,
+    "calls": {
+      "histogram": {
+        "1": 480,
+        "2": 870,
+        "3": 1050,
+        "4": 645,
+        "5": 105
+      },
+      "maximum": 5,
+      "mean": 2.6904761904761907,
+      "median": 3.0
+    },
+    "capabilities": {
+      "boundary": 645,
+      "clarification": 1950,
+      "commit": 1725,
+      "consent_or_interruption": 330,
+      "correction": 690,
+      "exception": 1110,
+      "lookup": 645,
+      "replay": 330
+    },
+    "compound": 2670,
+    "conversations": 3150,
+    "declared_groups": 210,
+    "delex_redundancy": 0.02825396825396831,
+    "families": 11,
+    "groups": 162,
+    "languages": {
+      "en": 1575,
+      "hi": 630,
+      "mixed": 945
+    },
+    "message_lengths": {
+      "histogram": {
+        "7": 120,
+        "9": 390,
+        "11": 630,
+        "13": 660,
+        "15": 495,
+        "17": 435,
+        "19": 210,
+        "21": 195,
+        "23": 15
+      },
+      "maximum": 23,
+      "mean": 13.685714285714285,
+      "median": 13.0
+    },
+    "openings": {
+      "ask_both": 15,
+      "ask_both ask_service": 300,
+      "ask_both ask_time": 300,
+      "ask_day": 315,
+      "ask_service": 315,
+      "ask_time": 300,
+      "clarify": 375,
+      "direct": 615,
+      "list_services catalog": 600,
+      "list_services catalog clarify": 15
+    },
+    "outcome_families": 30,
+    "parents": 90,
+    "primary_branches": {
+      "availability": 360,
+      "book": 915,
+      "busy": 315,
+      "cancel": 315,
+      "check_availability": 165,
+      "decline": 150,
+      "handoff": 150,
+      "lookup": 150,
+      "outside": 150,
+      "reschedule": 165,
+      "unsupported": 315
+    },
+    "same_behavior_excluding_opening": 29,
+    "same_language_redundancy": 0.8457142857142858,
+    "same_surface_and_behavior_excess": 89,
+    "secondary_intents": {
+      "book": 1725,
+      "cancel": 330,
+      "decline": 330,
+      "handoff": 180,
+      "lookup": 150,
+      "outside": 150,
+      "reschedule": 330,
+      "unsupported": 330
+    },
+    "strata": {
+      "adversarial": 150,
+      "after_booking": 150,
+      "ambiguous_after_commit": 15,
+      "cancel": 150,
+      "cancel_reversal": 15,
+      "conflict": 150,
+      "conflicting_requests": 15,
+      "correction": 150,
+      "decline": 150,
+      "delay_then_change": 15,
+      "duplicate": 150,
+      "escalation": 150,
+      "lost_after_change": 15,
+      "lost_reply": 150,
+      "multiple": 150,
+      "outside": 150,
+      "race_after_repair": 15,
+      "recovery": 150,
+      "refuse_then_transfer": 15,
+      "repair_then_cancel": 15,
+      "repeat_after_move": 15,
+      "reschedule": 150,
+      "standard": 150,
+      "timeout": 150,
+      "unavailable": 150,
+      "unavailable_then_claim": 15,
+      "unknown": 150,
+      "unsupported_confirmation": 150,
+      "validation": 150,
+      "withdraw": 150
+    },
+    "termination": {
+      "cancelled": 165,
+      "close": 315,
+      "conflict_end": 165,
+      "created": 1230,
+      "invalid_end": 150,
+      "missing_end": 150,
+      "moved": 330,
+      "queued": 180,
+      "redirect": 150,
+      "refuse": 315
+    },
+    "tool_names_only": 26,
+    "unique_facets": {
+      "authorization": 24,
+      "decisions": 162,
+      "outcome": 16,
+      "recovery": 10,
+      "states": 115,
+      "statuses": 42,
+      "tools": 31
+    },
+    "variants": {
+      "histogram": {
+        "15": 118,
+        "30": 42,
+        "60": 2
+      },
+      "maximum": 60,
+      "mean": 19.444444444444443,
+      "median": 15.0
+    }
+  }
+}
